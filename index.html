@@ -470,7 +470,7 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
   <p id="msg">Membuka server…</p>
   <div class="aksi" id="aksi"></div>
 </div>
-<p style="margin:0;font-size:11px;color:#667D80;opacity:.8">pintu v20</p>
+<p style="margin:0;font-size:11px;color:#667D80;opacity:.8">pintu v21</p>
 <script>
 /* Tentang MetaFilsafat: isi interaktif dan tautan loncat antarbagian (termasuk ke simulasi di bagian lain halaman) */
 (function(){
@@ -708,7 +708,7 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
     ac.textContent="";
     if(!hasil.length){
       if(inp.value.trim().length<2){ac.hidden=true;return}
-      var n=document.createElement("div");n.className="ask-h";n.textContent="Belum ada jawaban siap yang cocok. Tekan Enter (Cari) untuk bertanya di METAMetrik.";ac.appendChild(n);ac.hidden=false;return}
+      var n=document.createElement("div");n.className="ask-h";n.textContent="Belum ada jawaban siap yang cocok. Tekan Enter (Cari) untuk bertanya di METAMetrik.";ac.appendChild(n);ac.hidden=false;tipCoba();return}
     hasil.forEach(function(d,i){
       var b=document.createElement("button");b.type="button";b.setAttribute("role","option");b.setAttribute("aria-selected",String(i===aktif));
       var t=document.createElement("b");t.textContent=d.t;b.appendChild(t);
@@ -716,7 +716,7 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
       b.addEventListener("mousedown",function(e){e.preventDefault()});
       b.addEventListener("click",function(){pilih(i)});
       ac.appendChild(b)});
-    ac.hidden=false}
+    ac.hidden=false;tipCoba()}
   function tampil(){
     var v=inp.value;if(v.trim().length<2){tutup();return}
     muat().then(function(){if(inp.value!==v)return;hasil=cari(v);aktif=-1;gambar()})}
@@ -737,10 +737,10 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
   function tipBuat(){
     if(tipBox)return tipBox;
     tipBox=document.createElement("div");tipBox.id="mfTip";tipBox.setAttribute("role","note");tipBox.hidden=true;
-    tipBox.style.cssText="position:fixed;z-index:2147483001;display:flex;flex-direction:column;gap:6px;max-width:min(340px,calc(100vw - 16px));pointer-events:none";
-    TIPS.forEach(function(t){var d=document.createElement("div");d.textContent=t;
+    tipBox.style.cssText="position:fixed;z-index:2147483001;max-width:min(340px,calc(100vw - 16px));pointer-events:none";
+    TIPS.forEach(function(t,i){var d=document.createElement("div");d.textContent=t;
       d.style.cssText="box-sizing:border-box;padding:7px 11px;border-radius:10px;background:#0E3B3B;color:#EAFBF6;border:1px solid rgba(160,230,210,.55);box-shadow:0 6px 20px rgba(0,0,0,.35);font:12.5px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif";
-      tipBox.appendChild(d)});
+      if(i)d.style.marginTop="6px";tipBox.appendChild(d)});
     document.body.appendChild(tipBox);return tipBox}
   function nampak(e){if(!e||e.hidden)return false;var r=e.getBoundingClientRect();return r.width>4&&r.height>4&&getComputedStyle(e).visibility!=="hidden"}
   function vpT(){var v=window.visualViewport;return v?{t:v.offsetTop,b:v.offsetTop+v.height,l:v.offsetLeft,r:v.offsetLeft+v.width}:{t:0,b:innerHeight,l:0,r:innerWidth}}
@@ -756,10 +756,8 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
     tipBox.style.top=Math.round(y)+"px";tipBox.style.left=Math.round(x)+"px"}
   function tipTutup(){clearTimeout(tmTH);clearTimeout(tmTP);if(tipBox)tipBox.hidden=true}
   function tipTampil(){tipBuat();tipBox.hidden=false;tipLetak();clearTimeout(tmTH);tmTH=setTimeout(tipTutup,8000)}
-  inp.addEventListener("input",function(){
-    if(tipSudah||!inp.value.trim())return;
-    clearTimeout(tmTP);
-    tmTP=setTimeout(function(){if(document.activeElement!==inp||tipSudah)return;if(!nampak(ac))return;tipSudah=true;tipTampil()},260)});
+  /* pemicu: tepat saat daftar saran tampil (tak bergantung kecepatan ketik atau jaringan); sekali per fokus */
+  function tipCoba(){if(tipSudah||document.activeElement!==inp)return;tipSudah=true;tipTampil()}
   inp.addEventListener("blur",function(){tipSudah=false;tipTutup()});
   inp.addEventListener("keydown",function(e){if(e.key==="Escape")tipTutup()});
   window.addEventListener("resize",tipLetak);document.addEventListener("scroll",tipLetak,true);
