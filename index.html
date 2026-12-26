@@ -184,6 +184,30 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
         .ts-row .ts{flex:1;min-width:0;margin:0;padding:clamp(14px,3vw,32px)}
         @media(max-width:700px){.ts-row .ts-top .ts-gif{width:100%}.ts-row .ts h2{font-size:22px}.ts-row .ts-lirik{padding-left:10px;margin-bottom:14px}.ts-row .ts-lirik p{font-size:13px;line-height:1.5}.ts-row .ts-t{gap:8px;padding:8px 10px;min-height:52px}.ts-row .ts-n{width:28px;height:28px;font-size:13px}.ts-row .ts-go{width:28px;height:28px}.ts-row .ts-x b{font-size:14px}.ts-row .ts-x span{font-size:11.5px}.ts-row .ts{border-radius:20px}}
         @media (prefers-reduced-motion:reduce){.ts-eq i{animation:none;height:70%}.ts-t{transition:none}.ts-t:hover{transform:none}}
+
+  /* kotak tanya + autocomplete (level hubungan 5) */
+  .tm-ask{margin:12px 0 4px;padding:12px;border-radius:16px;background:#fff;border:1px solid rgba(31,122,122,.3);text-align:left}
+  .tm-ask label{display:block;font-weight:800;font-size:14px;color:#12353A;margin:0 0 8px}
+  .tm-ask .ask-r{display:flex;gap:8px}
+  .tm-ask input{flex:1;min-width:0;min-height:46px;padding:10px 14px;border-radius:999px;border:1.5px solid rgba(31,122,122,.4);font:inherit;font-size:16px;background:#F7FCFB;color:#183235}
+  .tm-ask input:focus{outline:2px solid #1F7A7A;outline-offset:1px}
+  .tm-ask button.ask-go{flex:none;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:#1F7A7A;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+  .tm-ask .ask-ac{margin-top:8px;max-height:46vh;overflow:auto;overscroll-behavior:contain;border-radius:12px;border:1px solid rgba(31,122,122,.25);background:#F0FAF8}
+  .tm-ask .ask-ac[hidden]{display:none}
+  .tm-ask .ask-ac button{display:block;width:100%;text-align:left;min-height:48px;padding:9px 14px;border:0;border-bottom:1px solid rgba(31,122,122,.14);background:none;color:#183235;font:inherit;cursor:pointer}
+  .tm-ask .ask-ac button[aria-selected=true],.tm-ask .ask-ac button:hover{background:#DDF1EC}
+  .tm-ask .ask-ac b{display:block;font-size:14.5px;line-height:1.35;color:#12353A}
+  .tm-ask .ask-ac small{display:block;margin-top:2px;font-size:12px;color:#5F8186}
+  .tm-ask .ask-h{padding:8px 14px;font-size:12px;color:#5F8186}
+  .tm-ask .ask-j{margin-top:10px;padding:12px 14px;border-radius:14px;background:#F0FAF8;border:1px solid rgba(31,122,122,.3)}
+  .tm-ask .ask-j[hidden]{display:none}
+  .tm-ask .ask-j h4{margin:0 0 8px;font-size:16px;line-height:1.35;color:#12353A}
+  #tentangMF .tm-ask .ask-j p{margin:8px 0;font-size:14.5px;line-height:1.6;white-space:pre-wrap;color:#24464C}
+  #tentangMF .tm-ask .ask-j p.ask-lb{margin:12px 0 2px;font-weight:800;color:#1F7A7A}
+  #tentangMF .tm-ask .ask-j p.ask-tag{font-size:12px;color:#5F8186;white-space:normal}
+  .tm-ask .ask-j .ask-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .tm-ask .ask-j .ask-b button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(31,122,122,.4);background:#fff;color:#1D5558;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+  #tentangMF .tm-ask p.ask-n{margin:8px 2px 0;font-size:12px;line-height:1.45;color:#5F8186}
 </style>
 </head>
 <body>
@@ -222,6 +246,16 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
       <a href="#tm5" data-go="#tm5"><i>05</i>Konversi Kontekstual</a>
       <a href="#tm6" data-go="#tm6"><i>06</i>Celah Kebenaran &amp; Pegangan</a>
     </nav>
+
+    <div class="tm-ask" id="mfAsk">
+      <form id="mfAskF" autocomplete="off" role="search">
+        <label for="mfAskQ">Tanya METAFilsafat</label>
+        <div class="ask-r"><input id="mfAskQ" type="text" inputmode="search" enterkeyhint="search" maxlength="1000" placeholder="Ketik pertanyaan atau kata kunci, mis. pencipta" aria-label="Pertanyaan untuk METAFilsafat" aria-autocomplete="list" aria-controls="mfAskAc"><button type="submit" class="ask-go">Tanya ›</button></div>
+        <div class="ask-ac" id="mfAskAc" role="listbox" hidden aria-label="Jawaban siap dari tulisan META"></div>
+      </form>
+      <div class="ask-j" id="mfAskJ" hidden aria-live="polite"></div>
+      <p class="ask-n">Pilih salah satu saran: jawaban siap tampil di sini (tanpa AI), diambil dari METAMetrik. Bila tidak ada yang cocok, tekan Tanya: pertanyaanmu dibawa ke METAMetrik dan ditanyakan ke AI.</p>
+    </div>
 
     <div class="tm-3">
       <article class="tm-c"><i>01 · Prinsip Utama</i><b>Melihat di Balik Istilah</b><p>Istilah hanyalah bungkus bahasa. Menggunakan istilah intelektual, kalam, atau mistik bukan berarti sepaham dengannya, melainkan mendudukkan posisinya agar makna hakikinya tidak disalahpahami.</p><a href="#m4" data-go="#m4" class="tm-l">Coba: ganti istilah, makna tetap ↗</a></article>
@@ -592,6 +626,109 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
   } catch (e) {
     gagal('Pintu gagal dibuka: ' + (e && e.message ? e.message : e));
   }
+})();
+</script>
+<script>
+/* Kotak tanya pintu: autocomplete berlevel 5 dari indeks_meta.json (hanya judul, kata kunci, persamaan kata, rantai sebab-akibat; tanpa isi jawaban). */
+(function(){
+  var inp=document.getElementById("mfAskQ"),ac=document.getElementById("mfAskAc"),fm=document.getElementById("mfAskF"),J=document.getElementById("mfAskJ");if(!inp||!ac||!fm||!J)return;
+  var LV=5,idx=null,graf=null,hasil=[],aktif=-1,tm=0,muatP=null;
+  function KW(t,q){var n=function(s){s=String(s==null?"":s).toLowerCase();try{s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"")}catch(_){}return s.replace(/['\u2019`]/g,"").replace(/[^a-z0-9#@\u0100-\uffff]+/g," ").trim()},Q=n(q).split(" ").filter(Boolean),T=" "+n(t)+" ";if(!Q.length)return 1;var P=Q.filter(function(w){return w.length>1&&!/^(yang|dan|dari|atau|dengan|untuk|pada|itu|ini|ada)$/.test(w)});if(P.length)Q=P;var c=0,p=0;Q.forEach(function(w){if(T.indexOf(w)>=0){c++;if(T.indexOf(" "+w)>=0)p++}});return c?c*10+p*3+(c===Q.length?5:0):0}
+  var BUANG=/\b(apa|apakah|itu|ini|bagaimana|mengapa|kenapa|jelaskan|tentang|adalah|yang|dan|dari|atau|dengan|untuk|pada|ada|maksud|artinya|arti)\b/gi;
+  /*MJ-GRAF-AWAL*/
+  /* Level hubungan: dari kata yang diketik, telusuri persamaan kata + sebab/akibat (rantai) sampai LV langkah; makin jauh makin kecil bobotnya. LV=0 = hanya yang diketik. */
+  function nrm(s){s=String(s==null?"":s).toLowerCase();try{s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"")}catch(_){}return s.replace(/['\u2019`]/g,"").replace(/[^a-z0-9]+/g," ").trim()}
+  function bangunGraf(sin,rt){
+    var g={},s=function(a,b){if(a===b)return;(g[a]=g[a]||{})[b]=1;(g[b]=g[b]||{})[a]=1};
+    (sin||[]).forEach(function(k){k=(k||[]).map(nrm).filter(Boolean);for(var i=0;i<k.length;i++)for(var j=i+1;j<k.length;j++)s(k[i],k[j])});
+    (rt||[]).forEach(function(r){r=(r||[]).map(nrm).filter(Boolean);for(var i=0;i+1<r.length;i++)s(r[i],r[i+1])});
+    return g}
+  function benih(v){
+    var n=nrm(v),nn=" "+n+" ",ws=n.split(" "),ak=ws[ws.length-1]||"",out=[];
+    for(var k in graf){
+      var ok=nn.indexOf(" "+k+" ")>=0||(ak.length>=4&&k.indexOf(ak)===0);
+      if(!ok&&k.indexOf(" ")>0){var kt=k.split(" ");for(var i=0;i<ws.length&&!ok;i++){if(ws[i].length>=4&&kt.indexOf(ws[i])>=0)ok=true}}   /* kata tunggal yang ikut membentuk frasa simpul: "wanita" -> "pria wanita" */
+      if(ok)out.push(k)}
+    return out}
+  function sebar(v,L){
+    var jr={},lap=benih(v);lap.forEach(function(k){jr[k]=0});
+    for(var h=1;h<=L&&lap.length;h++){var baru=[];lap.forEach(function(k){for(var t in graf[k]){if(!(t in jr)){jr[t]=h;baru.push(t)}}});lap=baru}
+    return jr}
+  
+  function cari(teks){
+    var v=String(teks||"").trim();if(v.length<2||!idx||!idx.length)return [];
+    var v2=v.replace(BUANG," ").replace(/\s+/g," ").trim()||v;
+    var jr=(LV>0&&graf)?sebar(v2,LV):null,W=[1,.5,.3,.2,.13,.09];
+    /* Kumulatif: level N memuat SEMUA hasil level 0..N-1 (urutan & isi tiap level tidak bergantung pada level yang dipilih). Langsung dulu, lalu level 1, 2, dst.; tiap level maks. 8 jawaban terbaik. */
+    var gr=[[],[],[],[],[],[]];
+    idx.forEach(function(d){
+      var s=KW(d.t,v2)*3+KW(d.k||"",v2)-d.t.length/10000;
+      if(s>0){gr[0].push({d:d,s:s,rel:""});return}
+      if(!jr)return;
+      var lv=99,mx=0,jm=0,kk="";
+      for(var k in jr){var h=jr[k];if(h<1)continue;var c=W[h]*(d._T.indexOf(" "+k+" ")>=0?30:d._K.indexOf(" "+k+" ")>=0?10:0);if(c<=0)continue;
+        if(h<lv){lv=h;mx=0;jm=0;kk=""}
+        if(h===lv){jm+=c;if(c>mx){mx=c;kk=k}}}
+      if(lv<=LV)gr[lv].push({d:d,s:mx+.15*(jm-mx)-d.t.length/10000,rel:kk+" · L"+lv})});
+    var out=[];
+    for(var L=0;L<=LV;L++){gr[L].sort(function(a,b){return b.s-a.s});out=out.concat(gr[L].slice(0,L?8:6))}
+    return out.map(function(o){o.d._rel=o.rel;return o.d})}
+  
+  function muat(){
+    if(muatP)return muatP;
+    muatP=fetch("indeks_meta.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+      idx=d.daftar||[];idx.forEach(function(e){e._T=" "+nrm(e.t)+" ";e._K=" "+nrm(e.k)+" "});graf=bangunGraf(d.sin,d.rt)
+    }).catch(function(){idx=[];graf={}});
+    return muatP}
+  function tutup(){ac.hidden=true;ac.textContent="";hasil=[];aktif=-1}
+  function dasar(){return String(window.__dasar||"https://metametrik.shares.zrok.io").replace(/\/+$/,"")}
+  function pergi(q){location.href=dasar()+"/"+q+"#tanya"}
+  function tutupJ(){J.hidden=true;J.textContent=""}
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  function tombolJ(box,txt,fn){var b=el("button",null,txt);b.type="button";b.addEventListener("click",fn);box.appendChild(b)}
+  function tampilJ(j,d){
+    J.textContent="";J.appendChild(el("h4",null,j?j.t:d.t));
+    if(j){String(j.jawaban||"").split(/\n{2,}/).forEach(function(par){
+      var m=/^(Kesimpulan:|Konsekuensi mutlak:)\n?([\s\S]*)$/.exec(par);
+      if(m){J.appendChild(el("p","ask-lb",m[1]));if(m[2])J.appendChild(el("p",null,m[2]))}else J.appendChild(el("p",null,par))});
+      J.appendChild(el("p","ask-tag","📚 Jawaban siap dari tulisan META (tanpa AI)"+(j.g?" · "+j.g:"")))}
+    else J.appendChild(el("p",null,"Jawaban belum bisa dimuat: server METAMetrik belum menyala atau tidak terjangkau. Coba lagi sebentar lagi, atau buka langsung di METAMetrik."));
+    var bx=el("div","ask-b");tombolJ(bx,"Buka di METAMetrik ›",function(){pergi("?mj="+encodeURIComponent(d.id))});tombolJ(bx,"Tutup",tutupJ);J.appendChild(bx);
+    J.hidden=false;try{J.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(_){}}
+  function pilih(i){
+    var d=hasil[i];if(!d)return;tutup();
+    J.textContent="Memuat jawaban…";J.hidden=false;
+    var ctl=window.AbortController?new AbortController():null,to=setTimeout(function(){if(ctl)ctl.abort()},9000);
+    fetch(dasar()+"/mj-pintu?id="+encodeURIComponent(d.id),{cache:"no-store",signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||!j||!j.jawaban)throw 0;return j})})
+      .then(function(j){tampilJ(j,d)},function(){tampilJ(null,d)})
+      .then(function(){clearTimeout(to)})}
+  function kirimAI(){var t=inp.value.trim();if(t)pergi("?tanya="+encodeURIComponent(t.slice(0,1000)))}
+  function gambar(){
+    ac.textContent="";
+    if(!hasil.length){
+      if(inp.value.trim().length<2){ac.hidden=true;return}
+      var n=document.createElement("div");n.className="ask-h";n.textContent="Belum ada jawaban siap yang cocok. Tekan Tanya untuk bertanya ke AI.";ac.appendChild(n);ac.hidden=false;return}
+    hasil.forEach(function(d,i){
+      var b=document.createElement("button");b.type="button";b.setAttribute("role","option");b.setAttribute("aria-selected",String(i===aktif));
+      var t=document.createElement("b");t.textContent=d.t;b.appendChild(t);
+      var s=document.createElement("small");s.textContent="📚 jawaban siap, tanpa AI"+(d._rel?" · 🔗 terkait: "+d._rel:"");b.appendChild(s);
+      b.addEventListener("mousedown",function(e){e.preventDefault()});
+      b.addEventListener("click",function(){pilih(i)});
+      ac.appendChild(b)});
+    ac.hidden=false}
+  function tampil(){
+    var v=inp.value;if(v.trim().length<2){tutup();return}
+    muat().then(function(){if(inp.value!==v)return;hasil=cari(v);aktif=-1;gambar()})}
+  inp.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(tampil,90);if(!J.hidden&&inp.value.trim().length<2)tutupJ()});
+  inp.addEventListener("focus",function(){if(inp.value.trim().length>=2)tampil();else muat()});
+  inp.addEventListener("blur",function(){setTimeout(tutup,180)});
+  inp.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){tutup();return}
+    if(ac.hidden||!hasil.length)return;
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();aktif=e.key==="ArrowDown"?(aktif+1)%hasil.length:(aktif<=0?hasil.length-1:aktif-1);gambar();var b=ac.querySelector('[aria-selected="true"]');if(b&&b.scrollIntoView)b.scrollIntoView({block:"nearest"})}
+  });
+  fm.addEventListener("submit",function(e){e.preventDefault();if(aktif>=0&&hasil[aktif])pilih(aktif);else kirimAI()});
 })();
 </script>
 </body>
