@@ -250,11 +250,11 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
     <div class="tm-ask" id="mfAsk">
       <form id="mfAskF" autocomplete="off" role="search">
         <label for="mfAskQ">Tanya METAFilsafat</label>
-        <div class="ask-r"><input id="mfAskQ" type="text" inputmode="search" enterkeyhint="search" maxlength="1000" placeholder="Ketik pertanyaan atau kata kunci, mis. pencipta" aria-label="Pertanyaan untuk METAFilsafat" aria-autocomplete="list" aria-controls="mfAskAc"><button type="submit" class="ask-go">Tanya ›</button></div>
+        <div class="ask-r"><input id="mfAskQ" type="text" inputmode="search" enterkeyhint="search" maxlength="1000" placeholder="Ketik pertanyaan atau kata kunci, mis. pencipta" aria-label="Pertanyaan untuk METAFilsafat" aria-autocomplete="list" aria-controls="mfAskAc"></div>
         <div class="ask-ac" id="mfAskAc" role="listbox" hidden aria-label="Jawaban siap dari tulisan META"></div>
       </form>
       <div class="ask-j" id="mfAskJ" hidden aria-live="polite"></div>
-      <p class="ask-n">Pilih salah satu saran: jawaban siap tampil di sini (tanpa AI), diambil dari METAMetrik. Bila tidak ada yang cocok, tekan Tanya: pertanyaanmu dibawa ke METAMetrik dan ditanyakan ke AI.</p>
+      <p class="ask-n">Pilih salah satu saran: jawaban siap tampil di sini (tanpa AI), diambil dari METAMetrik. Bila tidak ada yang cocok, tekan Enter (Cari) di keyboard: pertanyaanmu dibawa ke METAMetrik.</p>
     </div>
 
     <div class="tm-3">
@@ -708,7 +708,7 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
     ac.textContent="";
     if(!hasil.length){
       if(inp.value.trim().length<2){ac.hidden=true;return}
-      var n=document.createElement("div");n.className="ask-h";n.textContent="Belum ada jawaban siap yang cocok. Tekan Tanya untuk bertanya ke AI.";ac.appendChild(n);ac.hidden=false;return}
+      var n=document.createElement("div");n.className="ask-h";n.textContent="Belum ada jawaban siap yang cocok. Tekan Enter (Cari) untuk bertanya di METAMetrik.";ac.appendChild(n);ac.hidden=false;return}
     hasil.forEach(function(d,i){
       var b=document.createElement("button");b.type="button";b.setAttribute("role","option");b.setAttribute("aria-selected",String(i===aktif));
       var t=document.createElement("b");t.textContent=d.t;b.appendChild(t);
