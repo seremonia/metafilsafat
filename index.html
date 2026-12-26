@@ -680,7 +680,7 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
       idx=d.daftar||[];idx.forEach(function(e){e._T=" "+nrm(e.t)+" ";e._K=" "+nrm(e.k)+" "});graf=bangunGraf(d.sin,d.rt)
     }).catch(function(){idx=[];graf={}});
     return muatP}
-  function tutup(){ac.hidden=true;ac.textContent="";hasil=[];aktif=-1}
+  function tutup(){ac.hidden=true;ac.textContent="";hasil=[];aktif=-1;tipTutup()}
   function dasar(){return String(window.__dasar||"https://metametrik.shares.zrok.io").replace(/\/+$/,"")}
   function pergi(q){location.href=dasar()+"/"+q+"#tanya"}
   function tutupJ(){J.hidden=true;J.textContent=""}
@@ -728,6 +728,41 @@ a.tm-pindah{background:#E5F4F1 !important;border-color:#1F7A7A !important}
     if(ac.hidden||!hasil.length)return;
     if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();aktif=e.key==="ArrowDown"?(aktif+1)%hasil.length:(aktif<=0?hasil.length-1:aktif-1);gambar();var b=ac.querySelector('[aria-selected="true"]');if(b&&b.scrollIntoView)b.scrollIntoView({block:"nearest"})}
   });
+  /* pop-up penjelasan (seperti TipAC di METAMetrik, tetapi lebih dari satu): posisinya SELALU berlawanan dengan daftar saran.
+     Daftar di bawah kotak -> pop-up di atas; daftar di atas kotak -> pop-up di bawah. Tampil sekali tiap kotak difokuskan lalu diketik; hilang sendiri, saat blur, atau Esc. */
+  var TIPS=["💡 Boleh ketik lebih dari satu kata: urutan bebas, huruf besar/kecil bebas, dan tak harus semua kata cocok.",
+            "🔗 Saran ikut mencari kata sepadan dan sebab-akibat sampai 5 langkah. Tanda “terkait” berarti ditemukan lewat hubungan kata.",
+            "📚 Pilih saran: jawaban siap tampil di sini tanpa AI. Tak ada yang cocok? Tekan Enter (Cari): pertanyaan dibawa ke METAMetrik."];
+  var tipBox=null,tipSudah=false,tmTH=0,tmTP=0;
+  function tipBuat(){
+    if(tipBox)return tipBox;
+    tipBox=document.createElement("div");tipBox.id="mfTip";tipBox.setAttribute("role","note");tipBox.hidden=true;
+    tipBox.style.cssText="position:fixed;z-index:2147483001;display:flex;flex-direction:column;gap:6px;max-width:min(340px,calc(100vw - 16px));pointer-events:none";
+    TIPS.forEach(function(t){var d=document.createElement("div");d.textContent=t;
+      d.style.cssText="box-sizing:border-box;padding:7px 11px;border-radius:10px;background:#0E3B3B;color:#EAFBF6;border:1px solid rgba(160,230,210,.55);box-shadow:0 6px 20px rgba(0,0,0,.35);font:12.5px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif";
+      tipBox.appendChild(d)});
+    document.body.appendChild(tipBox);return tipBox}
+  function nampak(e){if(!e||e.hidden)return false;var r=e.getBoundingClientRect();return r.width>4&&r.height>4&&getComputedStyle(e).visibility!=="hidden"}
+  function vpT(){var v=window.visualViewport;return v?{t:v.offsetTop,b:v.offsetTop+v.height,l:v.offsetLeft,r:v.offsetLeft+v.width}:{t:0,b:innerHeight,l:0,r:innerWidth}}
+  function tipLetak(){
+    if(!tipBox||tipBox.hidden)return;
+    var ri=inp.getBoundingClientRect(),rl=nampak(ac)?ac.getBoundingClientRect():null,V=vpT(),h=tipBox.offsetHeight,w=tipBox.offsetWidth,g=6,atas;
+    atas=rl?(rl.top+rl.height/2)>=(ri.top+ri.height/2):true;           /* daftar di bawah -> pop-up di atas */
+    var y;
+    if(atas){y=ri.top-h-g;if(y<V.t+4){y=(rl&&rl.top>ri.top?rl.bottom:ri.bottom)+g}}      /* tak muat di atas: taruh di bawah daftar */
+    else{y=ri.bottom+g;if(y+h>V.b-4){y=(rl&&rl.bottom<ri.bottom?rl.top:ri.top)-h-g}}     /* tak muat di bawah: taruh di atas daftar */
+    if(y<V.t+4)y=V.t+4;if(y+h>V.b-4)y=Math.max(V.t+4,V.b-h-4);
+    var x=Math.min(Math.max(ri.left,V.l+8),V.r-w-8);if(x<V.l+4)x=V.l+4;
+    tipBox.style.top=Math.round(y)+"px";tipBox.style.left=Math.round(x)+"px"}
+  function tipTutup(){clearTimeout(tmTH);clearTimeout(tmTP);if(tipBox)tipBox.hidden=true}
+  function tipTampil(){tipBuat();tipBox.hidden=false;tipLetak();clearTimeout(tmTH);tmTH=setTimeout(tipTutup,8000)}
+  inp.addEventListener("input",function(){
+    if(tipSudah||!inp.value.trim())return;
+    clearTimeout(tmTP);
+    tmTP=setTimeout(function(){if(document.activeElement!==inp||tipSudah)return;if(!nampak(ac))return;tipSudah=true;tipTampil()},260)});
+  inp.addEventListener("blur",function(){tipSudah=false;tipTutup()});
+  inp.addEventListener("keydown",function(e){if(e.key==="Escape")tipTutup()});
+  window.addEventListener("resize",tipLetak);document.addEventListener("scroll",tipLetak,true);
   fm.addEventListener("submit",function(e){e.preventDefault();if(aktif>=0&&hasil[aktif])pilih(aktif);else kirimAI()});
 })();
 </script>
