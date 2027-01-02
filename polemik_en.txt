@@ -1,0 +1,312 @@
+# polemik_en.txt: English version of polemik.txt (Case Studies menu of METAMetrik).
+# Put it in the META folder next to polemik.txt. Field labels (AKTIF, KATEGORI, JUDUL, ...) and the values ya/tidak stay
+# in Indonesian so the same parser can read both files. Ids are identical to the Indonesian file.
+
+=== POLEMIK: energi ===
+AKTIF: ya
+KATEGORI: Divinity & Science
+JUDUL: “God Is Energy”: Does the Law of Conservation of Energy Make Energy Equal to God?
+KATA: god is energy, god is not energy, energy, law of conservation of energy, conservation of energy, light, nur, divine light, einstein, physics, matter, pantheism, god equals nature, nature equals god, power, force
+DEK: Light in the Quran is taken to be energy, energy cannot be created, so God is assumed to be energy.
+POLEMIK: The reasoning sounds scientific: Allah is called the light of the heavens and the earth (An-Nur 24:35), light consists of energy, energy can neither be created nor destroyed, so God is eternal energy. To someone whose faith is wavering, science seems to replace God.
+JERNIH:
+- The Quran does not assert that “Allah is light”. In the story of Abraham (Al-An’am 6:76), he did not love things that set, because light can be blocked and cut off. Allah, however, is never cut off from His servants (Al-Baqarah 2:255) and continually attends to everything (Ar-Rahman 55:29). What can be blocked is not God.
+- The First Law of Thermodynamics only says that the amount of energy is constant: it neither increases nor decreases. That is not a statement that it “came from nothing”. Constant is not the same as having no beginning.
+- The law applies to a closed system within the universe, so it says nothing about origins or an absolute cause. Forms of energy affect and limit one another, and that is relative cause and effect. The absolute cause limits and is not limited.
+- All created things do interact as energy (sounds, touch, even ideas affect us), but something that can affect and be affected is therefore not God, because God is not in friction with anything.
+PEGANGAN: God is not energy. Energy is a creation whose amount is constant; God is the Absolute Cause, limited by nothing. Citing the constancy of energy as proof of its divinity is a leap in meaning.
+SUMBER: METAPhilosophia: “Is God Energy?”
+
+=== POLEMIK: wahdah ===
+AKTIF: ya
+KATEGORI: Sufism & Tawhid
+JUDUL: Wahdat al-Wujud: If “Everything Is God”, Then Who Are We?
+KATA: wahdatul wujud, wahdat al-wujud, unity of being, everything is god, manunggaling kawula gusti, union with god, pantheism, sufi, sufism, al-hallaj, hulul, ittihad, creature and creator, god within the self, i am god, we are god
+DEK: Two camps accuse each other of impure monotheism, although they are guarding the same core.
+POLEMIK: Some understand wahdat al-wujud as “I am God” or “everything that exists is God”. Those who reject it ask: then does God punish God? Does God become a cat? On the other side, its supporters accuse the rejecters of not yet having purified their monotheism. Ordinary people are confused and their monotheism is shaken.
+JERNIH:
+- The key is the meaning of “One”. That God is One does not mean He has no attributes, nor that He is divided. His attributes are many from the side of our understanding, while His Essence is not separated into parts. What is divided is our point of view, not His oneness.
+- The relation between Creator and creation is read as dependence, not as “existing” versus “not existing”. Admitting that we exist does not cancel His oneness, and affirming the only Absolute Being does not deny us.
+- In this way the two camps can be bridged: both those who accept and those who reject are guarding the oneness of God, and only their way of expressing it differs.
+- The boundary is firm: a human being remains human, not God, however close one's position to Him. Ecstatic utterances, “ana al-Haqq”, or the union of servant and Lord must not be used to justify making oneself divine, let alone be repeated while fully conscious.
+PEGANGAN: Ways of expression may differ, but no one may deify the self. The creature's dependence on the Creator protects two things at once: His oneness and our existence.
+SUMBER: METAPhilosophia: “Enlightenment” and the section on wahdat al-wujud
+
+=== POLEMIK: pencipta ===
+AKTIF: tidak
+KATEGORI: Divinity & Logic
+JUDUL: “If Everything That Exists Has a Creator, Who Created God?”
+KATA: who created god, god was created, chain of causes, first cause, causality, infinite, without beginning, absolute cause, god has a creator, infinite regress
+DEK: The ultimate question used to bring down belief, answered with simple arithmetic.
+POLEMIK: If everything must have a creator, then God also has a creator, and that creator has another, without end. At first glance it sounds decisive, and many people stop there.
+JERNIH:
+- Something cannot exceed itself without an addition from outside. A glass of tea does not become a gallon, a ton of rice does not become ten tons, and ten balls in a room do not become more than ten, without something added from outside.
+- Now imagine an unlimited chain of causes. If its total stays fixed, the total is limited. If its total keeps growing, it grows by itself, and that amounts to being limited.
+- So the chain of creation cannot go back without end. It stops at one point: a Cause without a beginning. The question “who created God” assumes God is an effect, while what is being discussed is the very point where the chain stops.
+- The Quran also asks an equally basic question in return: were they created out of nothing, or did they create themselves?
+PEGANGAN: The question does not weaken God. It actually shows that the chain of causes must end at an Absolute Cause without a beginning.
+SUMBER: METAPhilosophia: dialogue sessions between an atheist and a theist; “Cycle”
+
+=== POLEMIK: kosong ===
+AKTIF: ya
+KATEGORI: Science & Faith
+JUDUL: “The Universe from a Quantum Void”: What Is Actually Being Discussed?
+KATA: quantum void, universe from nothing, vacuum, quantum fluctuation, nothingness, something from nothing, big bang, quantum field, quantum physics, universe created itself, god is unnecessary, empty, emptiness, nil, creation from nothing
+DEK: The word “empty” is used as if it meant “nothing”. In physics, empty turns out to contain something, and only nature is being discussed.
+POLEMIK: A popular argument: the universe could have arisen from nothing through quantum fluctuations, so the doctrine of creation is considered outdated. The argument is often spread on social media and shakes some people.
+JERNIH:
+- First, settle what is being discussed. The argument is about nature, that is, creation. God is not part of nature, so God does not “come from” a void, a field, or anything else. The physics does not touch God at all.
+- Examine the word “empty”. There is psychological emptiness, physical emptiness, and emptiness as the absence of any particular thing. In none of these contexts does it mean absolute nothingness.
+- In physics, a vacuum is a quantum field in its lowest energy state. It still exists, it fluctuates, and things can emerge from it. So it is a relative nothingness that we cannot perceive, not absolute non-existence.
+- Mass-energy conversion (E=mc²) shows that matter changes form rather than vanishing into nothing. So “the universe from a void” really means “one state of nature changing into another state of nature”.
+- From whichever direction it is argued, the result is the same: what science explains is change within nature. It does not prove that absolute nothingness produced something, and it says nothing about God.
+PEGANGAN: Science explains how things change form within nature. The quantum void is part of creation, not the origin of God.
+SUMBER: Addendum: “Emptiness Exists”
+
+=== POLEMIK: kejahatan ===
+AKTIF: ya
+KATEGORI: Divine Justice
+JUDUL: God Allows Evil and Suffering: Is God Unjust?
+KATA: problem of evil, evil, suffering, calamity, disaster, god allows evil, god is unjust, god is just, theodicy, why is there suffering, suffering children, war, natural disaster, injustice
+DEK: Suffering is the most human reason why faith wavers. The answer begins with how we judge.
+POLEMIK: Some evil is allowed, injustice goes on, and life is far from perfect. From this people conclude that God is bad, unjust, or imperfect.
+JERNIH:
+- Judgments of good and bad always work by comparison. I am bad compared with my friend, and my friend is good compared with someone else. Without something to compare, there is no measure of bad.
+- The Quran teaches this reasoning: had there been gods besides Allah in the heavens and the earth, both would have been ruined (Al-Anbiya 21:22). If there is only one God without partner, with which God would He be compared?
+- So Allah is not measured by human “good or bad”. Allah is the Absolute Truth. Just, because everything happens according to priority and the best comes only from Him. Perfect, because His power is not obstructed.
+- “Relative” does not mean right or wrong, but varied and dynamic, with many opportunities, many choices, and much leniency. Right and wrong lie in the decisions of humans as subjects, not in the variety of reality.
+PEGANGAN: Suffering is real for human beings and deserves an empathetic response. But concluding that God is bad applies a measure used between humans to the One who has no comparison.
+SUMBER: METAPhilosophia: “Because He Allows Evil to Happen, Is God Evil?”
+
+=== POLEMIK: kabah ===
+AKTIF: ya
+KATEGORI: Worship
+JUDUL: Do Muslims Worship the Kaaba? An Accusation Answered by the Change of Qibla
+KATA: kaaba, ka'bah, worshipping the kaaba, worshipping a stone, qibla, change of qibla, idol, object of worship, tawaf, black stone, stone worshippers, grand mosque, polytheist, statue
+DEK: All prayers face one building, so it is taken to be what is worshipped.
+POLEMIK: Wherever Muslims pray, they face the Kaaba. Critics therefore conclude that the Kaaba is the “god” of Muslims. A new learner can be shaken by so brief an accusation.
+JERNIH:
+- Turn the question around: if the Kaaba is not what is worshipped, how does it differ from Allah as the object of worship? The answer lies in the change of the qibla from Jerusalem (Bayt al-Maqdis) to the Grand Mosque.
+- Al-Baqarah 2:142 affirms that east and west belong to Allah. What moved was a location, and that location is a creation owned by Allah, not Allah Himself. If the qibla were God, God could not be “moved”.
+- Al-Baqarah 2:144 says the Prophet was directed to the Grand Mosque, the direction he hoped for. So the Kaaba is the point that indicates the direction of prayer, not the goal of worship.
+- During remembrance (dhikr), one's awareness is not always directed to the qibla. When prayer is possible, the body faces the Kaaba while awareness goes to Allah. These are two different positions.
+PEGANGAN: The qibla is a shared direction in worship, while the one worshipped remains Allah. That the qibla could be moved is proof that it is not the object of worship.
+SUMBER: METAPhilosophia: “The Kaaba Is Not an Object of Worship”
+
+=== POLEMIK: nasikh ===
+AKTIF: ya
+KATEGORI: The Quran
+JUDUL: Were Quranic Verses “Replaced”? Understanding Naskh Without Calling the Quran Contradictory
+KATA: nasikh mansukh, naskh, abrogation, verses replaced, verses deleted, verses cancelled, quran changed, quran contradiction, written by muhammad, rules changed, change of law, gradual law, gradual prohibition of wine, inserted verses, purity of the quran, accusation of insertion, divine intervention
+DEK: If some verses are abrogated, is the Quran really consistent?
+POLEMIK: People hear that some verses are abrogated by others. Critics ask: if God is All-Knowing, why would He need to revise His words? Some believers become confused too.
+JERNIH:
+- According to METAFilsafat, at a fundamental level no verse contradicts another and none is cancelled by another. No verse is false; all remain valid and usable (Fussilat 41:42).
+- An apparent change of rule, for example from permitted to forbidden, is not proof of cancellation. It is gradual teaching. An example is intoxicating drink, first explained by weighing benefit against harm (Al-Baqarah 2:219) before being firmly forbidden.
+- A verse explaining an early stage still applies to similar patterns that need a gradual approach. So it is not deleted but used according to its context.
+- Even if some rule was superseded, this happened before the Quran was compiled into a book. No verse that should be there was missed, and even where there was a dilemma in choosing a verse, Allah's protection was there.
+PEGANGAN: Differences of hierarchy and stage are not contradiction. It is the way of reading that needs clarifying, not the content that is shaky. For legal details, still refer to the scholars.
+SUMBER: METAPhilosophia: “Nasikh Mansukh”
+
+=== POLEMIK: reinkarnasi ===
+AKTIF: ya
+KATEGORI: Belief & Consciousness
+JUDUL: Reincarnation: Many Say They Remember a Past Life. Is That Proof?
+KATA: reincarnation, rebirth, living again, karma, samsara, regression hypnosis, regression, past life, past life memory, remembering a past life, spirit, soul, subconscious, returned to the world, tanasukh
+DEK: Testimonies and regression hypnosis are often used to claim that humans are born again.
+POLEMIK: Some people feel they know a place they have never visited, some speak under hypnosis as another figure, and there are verses about repeated life and death. From this it is concluded that humans are reborn and that Islam should accept it too.
+JERNIH:
+- The experiences are not rejected. METAFilsafat accepts that the phenomenon happens, then asks what explains it.
+- A person's life leaves a very detailed imprint in the subconscious. When replayed, the imprint looks as if it is alive and conscious, although it is only a re-enactment. In regression hypnosis, the subconscious displays a stored profile, and that profile feels like another person.
+- So the phenomenon is real, but it need not mean that the same person lives again. This explanation also applies to dreams of meeting the deceased, or the feeling of resembling someone who has died.
+- As for the verses, look at the core of reincarnation: living again to perfect the quality of one's life. Al-Mu’minun 23:99-100 says the request to be sent back to do good is refused. Al-Baqarah 2:28 mentions repeated life and death, but not a purpose of self-improvement.
+- The verse about being returned to old age (An-Nahl 16:70) concerns a living person becoming senile, not being reborn as a baby.
+- This explanation is limited to the context of the Quran. Followers of other beliefs may hold different views, and there is no compulsion.
+PEGANGAN: The experience of remembering a past life can be explained without concluding rebirth. In the context of the Quran, there is no chance to return to the world to improve oneself.
+SUMBER: METAPhilosophia: “Reincarnation” and “This is important, so that we do not understand verses out of context”
+
+=== POLEMIK: haji ===
+AKTIF: ya
+KATEGORI: Worship
+JUDUL: Does the Hajj Only Profit the Arabs? Quotas, Costs, and Foreign Exchange
+KATA: hajj, pilgrimage, umrah, hajj quota, foreign exchange, hajj cost, pilgrims' money, saudi arabia, makkah, mecca, profits the arabs, pillars of islam, if able, hajj economy, hajj business, hajj is only ritual
+DEK: An objection that sounds reasonable: pilgrims' money flows to one country.
+POLEMIK: The accusation: the Hajj only benefits parties in Makkah through foreign exchange, high costs, and quotas, so the worship is seen as an economic tool. Some also ask why this pillar of Islam is limited to “those who are able” and given a quota.
+JERNIH:
+- Accept the objection, then follow it to the end. There are indeed economic benefits for the destination. The question is whether that benefit is the purpose of the worship or a result of its location.
+- The location is far away, so it costs money. That follows from where the place is, not from the purpose of the worship. Even someone living near Makkah needs funds, only less.
+- The condition “if able” does not turn the pillar into one for a particular class. The pillar remains universal. The condition is a sign of realism, just as charity is also given according to ability.
+- Quotas exist because the place is limited. Without limits, no place would be enough for everyone at the same time.
+- The Hajj also cannot be replaced by merely “being present in your heart”. Physical ritual is needed because we still live in the physical realm, and the inner self is improved together with the ritual, not apart from it.
+PEGANGAN: Cost, quotas, and the condition of ability are natural results of distance and limited space. Do it according to your ability, then complete it in stages.
+SUMBER: METAPhilosophia: discussions on the Hajj, “if able”, and quotas
+
+=== POLEMIK: kekerasan ===
+AKTIF: ya
+KATEGORI: Law & Violence
+JUDUL: Islam Accused of Permitting Murder: Are There Not War and the Honor of Martyrdom?
+KATA: islam is a violent religion, violence, killing, murder, kill, jihad, war, terrorist, terrorism, radical, suicide bombing, martyrdom, martyr, being killed, transgressing limits, islam permits murder, killing unbelievers
+DEK: The charge that Islam is a violent religion is clarified through the limits on killing and the difference between being urged to kill and being killed.
+POLEMIK: The accusation: Islam permits and even glorifies killing. There are verses about war and there is the honor of martyrdom, so it is thought to encourage people to seek death by killing or being killed.
+JERNIH:
+- Accept the objection: there are indeed verses about war and there is the rank of martyr. Then follow the consequence: what rules bind all of this.
+- Killing itself is strictly forbidden. Killing a person without just cause is likened to killing all of humanity (Al-Ma'idah 5:32). Whoever violates this is counted among wrongdoers.
+- Even when killing is permitted for a just cause, limits must not be exceeded (Al-Isra' 17:33). So there is no Islamic concept that allows sadistic killing, killing without reason, or killing as a ritual.
+- The story of Abraham's sacrifice ends with his son being saved. The lesson: the horror of killing one's own child is not justified, even for a reason that seems noble, for the sake of Allah.
+- Distinguish urging people to kill from the condition of being killed. Urging killing is strictly forbidden because the act of killing can be wrong. Martyrdom is a passive condition that befalls one who defends the truth, not a target to be sought. Those who killed the prophets are harshly condemned (Ali 'Imran 3:21).
+- Nor must the best death come through being killed. What is praised is a good ending while striving for divine values, not looking for ways to be killed.
+- From whichever direction it is argued, the result is the same: there is no permission to kill without just cause, limits must not be exceeded, and being killed is not something one is urged to seek.
+PEGANGAN: The charge of violence collides with Islam's own rules: killing is strictly forbidden, even where permitted it has limits, and martyrdom is not a call to seek death.
+SUMBER: Addendum: “Islam's Rules on Killing”; “Death by Being Killed Is Not Recommended, but If It Happens While Striving for God, That Is Martyrdom”
+
+=== POLEMIK: terpecah ===
+AKTIF: ya
+KATEGORI: Community & History
+JUDUL: “Islam Is Divided, So Which One Is Right?” Answering the Charge of Division
+KATA: islam is divided, division, disunity, groups, schools of law, sects, denominations, firqah, polytheist, ar rum 32, khilafiyah, differences, many groups in islam, muslims quarrelling, division of the community
+DEK: The many groups are used to claim that Islam is not one. A question in return: who is doing the dividing?
+POLEMIK: The accusation: Islam should be one, but it is split into many groups, each believing it is right. The accuser cites Ar-Rum 31-32 about those who split their religion into factions, then concludes that Muslims are among the polytheists.
+JERNIH:
+- Accept the objection: groups do exist. Then distinguish being different from being broken apart. Different means not the same, but does not require division. Islam remains one because all groups use the same Quran, and other religions also have internal differences.
+- Ask for the accusation to point to someone: who is doing the dividing, and who among Muslims is a polytheist? A charge that cannot point to anyone is mere conjecture (Al-Baqarah 2:78) and cannot be tested.
+- The causes the accuser brings are themselves human behavior: following the majority (Al-An'am 6:116), continuing ancestral tradition without basis (Al-Baqarah 2:170), and relying heavily on references outside the Quran. All are the behavior of the community, not the content of the teaching.
+- The disobedience of some believers is not a sign that Islam is imperfect. It happens in every religion. Ar-Rum 31-32 describes a human condition, and the conclusion is left to the reader's reason.
+- Generalizing to the future is not valid either: a teaching with strong seeds and a preserved Quran does not become weak merely because some followers are weak.
+- From whichever direction it is argued, the criticism stops at the behavior of the community. It does not reach the teaching, so it fails to refute anything fundamental.
+PEGANGAN: What division tests is the community's obedience, not the perfection of the teaching. Different is not the same as divided.
+SUMBER: METAPhilosophia: “Islam Is Not Divided”; “An Interesting Discussion on the Charge That Islam Is Divided”
+
+=== POLEMIK: kontradiksi ===
+AKTIF: ya
+KATEGORI: Understanding the Quran
+JUDUL: “Allah Does Not Yet Know?” An Alleged Contradiction in the Quran and Differences of Context
+KATA: alleged contradiction, conflicting verses, quran contradicts itself, allah does not yet know, allah does not know, at taubah 9:16, mistranslation, translation, different context, errors in the quran, knowledge of allah, verses refute each other, wrong scripture, inconsistent
+DEK: One sentence in a translation reads as if Allah's knowledge were limited. Read in full, the meaning differs.
+POLEMIK: A questioner cites Surah At-Taubah 9:16, translated as saying that Allah does not yet know those among you who strive. It gives the impression that Allah does not know yet, so it is seen as contradicting other verses saying Allah is All-Knowing.
+JERNIH:
+- Accept the objection: that sentence, when cut off, does sound like limited knowledge. Then read the whole verse, not one fragment.
+- The verse has three parts that complete one another. First, Allah “does not yet know” in the sense of not yet having witnessed the proof from those who strive. Second, you are asked to prove that you take no intimate allies besides Allah, His Messenger, and the believers. Third, Allah is fully aware of what you do, so He cannot be deceived.
+- The common thread: the verse reminds people whom they are dealing with, so they should not deceive the believers, because Allah, who cannot be deceived, is witness.
+- In principle, the Quran affirms that there is no contradiction within it. So explaining one verse with another is not taking it out of context, but linking the same or different contexts under their parent context.
+- From whichever direction it is read, “does not yet know” cannot mean that Allah's knowledge is limited, because the same verse closes by affirming that He knows.
+PEGANGAN: Alleged contradictions usually come from fragments or translations detached from context. Read the whole verse and link it with other verses.
+SUMBER: METAPhilosophia: “Alleged Contradictions and Differences of Context”; “Relevance (Makshum) Article”
+
+=== POLEMIK: ragu ===
+AKTIF: ya
+KATEGORI: Stories of the Prophets
+JUDUL: Did the Prophet Muhammad Ever Doubt the Revelation?
+KATA: prophet muhammad doubted, doubt of the prophet, doubting revelation, yunus 10:94, if you are in doubt, prophet was unsure, prophet never doubted, doubt and not knowing, revelation to muhammad, muhammad doubted
+DEK: A verse saying “if you are in doubt” is used to claim the prophet was unsure of his revelation.
+POLEMIK: A verse instructs that if any doubt should arise, ask those who read the scripture before you (Yunus 10:94). Critics conclude that the Prophet Muhammad once doubted what was revealed to him.
+JERNIH:
+- Accept that reading, then notice the word “if”. Allah presents doubt as something that has not happened: it is a caution, not a report that the doubt existed.
+- The instruction is also clear: should doubt arise, find out that parts of earlier scriptures confirm what is sent down in the Quran. Only parts of the earlier scriptures are meant, not all of them.
+- Distinguish doubting from not knowing. One who doubts ends up disputing. One who does not know ends up finding out. The Prophet did not dispute the revelation; he did not know, then Allah taught him, and the final state was certainty.
+- That certainty appears in what he was told to declare: that he is only a human like you, to whom it is revealed that your God is One God (Al-Kahf 18:110).
+- From whichever direction it is read, the result is the same: no verse states that the Prophet disputed or rejected the revelation. Reading “if” as “already” actually belittles the precision of the Quran.
+PEGANGAN: The word “if” marks something that has not happened. Not knowing and then being taught is not the same as doubting and then disputing.
+SUMBER: METAPhilosophia: “The Prophet Muhammad Never Doubted”
+
+=== POLEMIK: kafir ===
+AKTIF: ya
+KATEGORI: Religion & Tolerance
+JUDUL: The Term “Kafir” Seen as Insulting Other Religions: Who Is Really the Victim?
+KATA: kafir, unbeliever, infidel, calling others unbelievers, the term kafir, intolerant, intolerance, tolerance, other religions, lost sheep, playing victim, victim, nasrani, christian, insulting other religions, troublemakers, al maidah 82, disparaging other religions
+DEK: Islam is accused of demeaning other religions with the word kafir, although every community has its own terms.
+POLEMIK: The accusation: Islam brands those of other faiths as kafir, so it is considered intolerant and insulting to other religions. Some then act as victims when another religion uses a similar term for Muslims.
+JERNIH:
+- Accept that the term exists, then follow where this objection leads. Islam uses the word kafir for those who are not Muslim, and Christianity uses “lost sheep” for those who are not Christian. Each community has its own standard of faith.
+- So there is no need to act as a victim when another religion uses its own term, because one's own religion also has a similar term for others.
+- The Quran also teaches acting according to context. Those who call themselves Christians, because among them are priests and monks who are not arrogant, are described as closest in friendship to the believers (Al-Ma'idah 5:82). Appreciating someone's good character does not mean agreeing with their belief.
+- Sensitive questions are not a problem as long as they are asked politely. If the answer does not yet satisfy, keep asking in a good way, not with abuse. If you disagree, the best choice is to stay silent or leave the discussion.
+- From whichever direction it is argued, the result is the same: every belief has its boundaries and its own terms, and what is tested is the manners of expressing them, not the right to have the term.
+PEGANGAN: Every community has terms about faith. What sets people apart is their manners in asking and responding, not who most deserves to feel insulted.
+SUMBER: METAPhilosophia: “PLAYING VICTIM: Calling Other Religions Unbelievers”
+
+=== POLEMIK: hinaan ===
+AKTIF: ya
+KATEGORI: Manners & Insults
+JUDUL: Religion and the Prophet Insulted: Why Were Prophets Patient, and What Should We Do?
+KATA: insulting religion, insults, insulting islam, insulting the prophet, blasphemy, mockery, ridicule, abuse, prophet insulted, prophet patient, why was the prophet not angry, manners in debate, report to admin, scorn, harassment, mocking islam
+DEK: Anger when religion is insulted is clarified through three reasons for stopping insults.
+POLEMIK: A common question: the prophets were patient even when insulted, trampled on, and treated as enemies, yet their followers feel angry when their religion and prophet are insulted. Is that anger wrong, and how should one respond to insults against a particular religion or belief?
+JERNIH:
+- Accept the annoyance as human, then ask why insults need to be stopped.
+- First reason: insults can bring down the foundation of faith of those whose knowledge is not yet sufficient. Our task is to prevent this so that their foundation stays intact.
+- Second reason: where a community's faith has proven firm, insults still need to be stopped on the basis of the false accusations.
+- Third reason: if the false accusations cannot be stopped, the insults must be stopped on the basis of civilized humanity. Coarse language strikes a very sensitive ego, makes people lose judgment, breaks ties, and ends in conflict.
+- In a discussion space, asking sensitive things is allowed if done politely. If you disagree, staying silent and leaving is better than exploding with improper words. Messages insulting the prophet or religion should be reported to the admin promptly, because letting them stay is also a matter of responsibility.
+- From whichever direction it is viewed, the conclusion is the same: patience does not mean letting things pass, and upholding manners is done in a way that does not add to the conflict.
+PEGANGAN: Stop insults to protect fragile faith, reject falsehood, and uphold human decency, not out of emotion.
+SUMBER: METAPhilosophia: “Insults Against a Particular Religion or Belief”; “PLAYING VICTIM: Calling Other Religions Unbelievers”
+
+=== POLEMIK: sesat ===
+AKTIF: ya
+KATEGORI: Divinity
+JUDUL: “Allah Leads People Astray?” Answering the Charge and the Use of Other Scriptures to Disparage Islam
+KATA: allah leads astray, led astray by allah, astray, misguidance, guidance, hidayah, al a'raf 186, fasiq, atheists are not guided, left astray, psalms, other scriptures, disparaging islam with another religion
+DEK: A verse saying Allah leaves someone astray is read in part, then used to disparage Islam.
+POLEMIK: Some cite Al-A'raf 7:186 (whoever Allah leaves astray has no one to guide them) and set it beside a verse from another religion's scripture saying God shows the way to those who stray. The conclusion: the God of Islam leads astray, while the God of other religions guides.
+JERNIH:
+- Accept the comparison, then read the Quranic verse in its wider context, not in fragments.
+- Allah leaves astray those whose condition is already fasiq, that is, who have gone too far. So it must be shown that they are in fact the ones astray. There is also a verse describing how those who reject regard the believers as the ones astray (Al-Muthaffifin 83:32).
+- Allah provides many places and ways to obtain guidance, as exemplified by the Prophet Moses to his people (Al-Baqarah 2:67). The opportunity is open to those who sincerely seek the truth, except those who close themselves off.
+- A question in return: if the accuser's version of God is more willing to guide, why do many atheists not receive guidance? The answer is the same as above: they close themselves off.
+- Bringing in another religion to disparage Islam does not help in facing atheists, because religious people end up quarrelling among themselves. It is more useful to understand the common ground of faith.
+- From whichever direction it is read, the result is the same: being left astray is the result of closing oneself off from guidance that is actually available, not God deliberately misleading.
+PEGANGAN: Being left astray results from closing oneself off, not from a will to mislead. Read the whole verse and do not pit religions against each other in front of atheists.
+SUMBER: METAPhilosophia: “If you bring in another religion to disparage Islam, that attitude is itself mistaken...”
+
+=== SINONIM ===
+# One line = one group of words treated as the same. A typed word is searched together with its whole group.
+god, allah, lord, rabb, divine, creator
+energy, power, force
+light, nur, ray
+prophet, messenger, muhammad
+quran, koran, al-quran, scripture, holy book, revelation
+verse, ayah, surah, word of god
+insult, insulting, insulted, mock, mocking, mockery, ridicule, scorn, abuse, blasphemy, defamation, harassment
+accuse, accusation, accused, slander, charge, allegation
+kill, killing, murder, killed, slay
+violence, violent, terror, terrorist, terrorism, radical, radicalism, brutal, sadistic, bomb
+war, jihad, warfare, fighting
+martyr, martyrs, martyrdom, shahid
+kafir, kufr, unbeliever, disbeliever, infidel, non-muslim
+polytheist, polytheism, shirk, associating partners
+astray, misguidance, mislead, lost, deviant
+guidance, hidayah, guide
+atheist, atheism, godless, anti-god
+agnostic, agnosticism
+contradiction, contradictory, conflicting, inconsistent, inconsistency
+wrong, mistake, error
+division, divided, split, disunity, faction, school of law, madhhab, sect, denomination, firqah
+reincarnation, rebirth, reborn, tanasukh, samsara, karma, living again
+spirit, soul
+hajj, umrah, pilgrimage
+makkah, mecca, holy land
+money, cost, fee, economy, business, commercial, profit, foreign exchange
+quota, allocation, waiting list, queue
+kaaba, ka'bah, house of god, qibla
+idol, statue, object of worship, stone worship, idolatry
+empty, emptiness, void, vacuum, nothingness, nothing
+quantum, quantum physics
+nature, universe, cosmos
+science, scientific, knowledge
+evil, wickedness, bad
+suffering, calamity, disaster, misery
+justice, just, unjust, injustice, oppression
+naskh, nasikh, mansukh, abrogation, abrogated, replaced, deleted, cancelled
+doubt, doubting, hesitation, unsure, uncertain
+intolerant, intolerance, tolerance
+islam, muslim, muslims, ummah
+sufi, sufism, mysticism, mystic, tariqa
+human, humankind, person
+destiny, fate, qadar, decree
+evolution, darwin, natural selection
+surrender, trust in god, tawakkul
+patience, patient, forbearance
+anger, angry, emotion, wrath
+sin, wrongdoing
+heaven, paradise, jannah, hereafter
+hell, jahannam, punishment, torment

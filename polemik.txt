@@ -1,0 +1,325 @@
+# polemik.txt — kumpulan polemik untuk menu Studi Kasus METAMetrik (ledekan, hinaan, tuduhan terhadap Islam beserta penjernihannya).
+# Taruh file ini di folder META (sama dengan Substack.txt, METAPhilosophia.txt, addendum.txt). Server membacanya sendiri dan
+# MEMBACA ULANG otomatis tiap kali file ini berubah (tanpa restart). Pencarian, saran kata (autocomplete) dan artikel semuanya
+# diambil dari file ini, TANPA memanggil API.
+#
+# CARA MENAMBAH POLEMIK BARU: salin satu blok "=== POLEMIK: ... ===" di bawah, ganti id (huruf kecil tanpa spasi, belum dipakai),
+# lalu isi tiap baris. Isi tiap bagian satu baris saja (boleh panjang). Baris JERNIH berisi butir yang diawali "- ".
+#   AKTIF   : ya = tampil, tidak = disimpan tetapi disembunyikan
+#   KATEGORI: label kecil di atas judul kartu
+#   KATA    : indeks pencarian, dipisah koma (boleh frasa). Ini juga sumber saran kata. Makin lengkap makin mudah ketemu.
+#   DEK     : satu kalimat pengantar (tampil di kartu hasil)
+#   POLEMIK : apa yang diperdebatkan / tuduhannya
+#   JERNIH  : cara METAFilsafat menjernihkan (terima, ikuti, tunjukkan konsekuensi, ke mana bermuara)
+#   PEGANGAN: kalimat penutup yang bisa dipegang
+#   SUMBER  : asal tulisan
+# Baris berawalan # diabaikan. Persamaan kata ada di bagian "=== SINONIM ===" paling bawah (satu baris = satu kelompok kata sama).
+
+=== POLEMIK: energi ===
+AKTIF: ya
+KATEGORI: Ketuhanan & Sains
+JUDUL: “Tuhan Itu Energi”: Benarkah Hukum Kekekalan Energi Menyamai Tuhan?
+KATA: tuhan energi, tuhan bukan energi, energi, hukum kekekalan energi, kekekalan energi, cahaya, nur, nur ilahi, einstein, fisika, materi, panteisme, tuhan sama dengan alam, alam sama dengan tuhan, tenaga, daya
+DEK: Cahaya di Al-Quran dianggap energi, energi tak bisa diciptakan, maka Tuhan dikira energi.
+POLEMIK: Alurnya terdengar ilmiah: Allah disebut cahaya langit dan bumi (An-Nur 24:35), cahaya tersusun dari energi, energi tidak bisa diciptakan maupun dimusnahkan, jadi Tuhan adalah energi yang kekal. Bagi yang imannya sedang goyah, sains seolah menggantikan Tuhan.
+JERNIH:
+- Al-Quran tidak menegaskan “Allah adalah cahaya”. Dalam kisah Ibrahim (Al-An’am 6:76) beliau tidak suka kepada yang terbenam, sebab cahaya bisa terhalang dan terputus. Sedangkan Allah tidak pernah terputus dari hamba-Nya (Al-Baqarah 2:255) dan terus mengurus segala sesuatu (Ar-Rahman 55:29). Yang bisa terhalang bukan Tuhan.
+- Hukum Termodinamika I hanya mengatakan jumlah energi konstan: tidak bertambah, tidak berkurang. Itu bukan pernyataan “tidak berasal dari apa pun”. Konstan tidak sama dengan tak berawal.
+- Hukum itu berlaku untuk sistem tertutup di alam semesta, jadi ia tidak bicara tentang asal-usul atau sebab mutlak. Energi saling mempengaruhi dan saling membatasi, itulah sebab-akibat relatif. Sebab mutlak itu membatasi dan tidak dibatasi.
+- Semua ciptaan memang berinteraksi sebagai energi (suara, sentuhan, ide pun memengaruhi kita), tetapi sesuatu yang bisa memengaruhi dan dipengaruhi berarti bukan Tuhan, sebab Tuhan tidak bergesekan dengan apa pun.
+PEGANGAN: Tuhan bukan energi. Energi adalah ciptaan yang konstan jumlahnya; Tuhan adalah Sebab Mutlak yang tidak dibatasi apa pun. Menyebut kekekalan jumlah energi sebagai bukti ketuhanan adalah loncatan makna.
+SUMBER: METAPhilosophia: “Apakah Tuhan Itu Energi”
+
+=== POLEMIK: wahdah ===
+AKTIF: ya
+KATEGORI: Tasawuf & Tauhid
+JUDUL: Wahdatul Wujud: “Semua Adalah Tuhan”, Lalu Siapa Kita?
+KATA: wahdatul wujud, semua adalah tuhan, manunggaling kawula gusti, bersatu dengan tuhan, panteisme, sufi, tasawuf, al-hallaj, hulul, ittihad, makhluk dan khalik, tuhan ada di dalam diri, aku adalah tuhan, kita tuhan
+DEK: Dua kubu saling menuduh tidak memurnikan tauhid, padahal inti yang dijaga sama.
+POLEMIK: Ada yang memahami wahdatul wujud sebagai “aku adalah Tuhan”, “semua yang ada adalah Tuhan”. Penolaknya bertanya: kalau begitu Tuhan menyiksa Tuhan? Tuhan menjadi kucing? Di sisi lain, penerimanya menuduh yang menolak belum memurnikan tauhid. Orang awam bingung dan tauhidnya ikut goyah.
+JERNIH:
+- Kuncinya ada pada makna “tunggal”. Tuhan tunggal tidak berarti tidak punya sifat, dan juga tidak terbagi. Sifat-Nya banyak di sisi pemahaman kita, sedangkan Zat-Nya tidak terpisah-pisah. Yang terbagi adalah sudut pandang kita, bukan ketunggalan-Nya.
+- Hubungan Pencipta dan ciptaan dibaca sebagai kebergantungan, bukan sebagai “ada” lawan “tiada”. Mengakui bahwa kita ada tidak menggugurkan keesaan-Nya, dan mengakui satu-satunya Wujud Mutlak tidak meniadakan kita.
+- Dengan begitu kedua kubu bisa dijembatani: yang menerima dan yang menolak sama-sama menjaga keesaan Tuhan, hanya cara mengungkapkannya yang berbeda.
+- Batasnya tegas: manusia tetap manusia, bukan Tuhan, sedekat apa pun posisinya kepada-Nya. Ucapan syatahat, “ana al-Haqq”, atau manunggaling kawula-Gusti tidak boleh dijadikan pembenaran untuk menuhankan diri, apalagi diulang-ulang dalam keadaan sadar.
+PEGANGAN: Boleh berbeda cara mengungkapkan, tetapi tidak boleh ada yang menuhankan diri. Kebergantungan makhluk kepada Pencipta menjaga dua hal sekaligus: keesaan-Nya dan keberadaan kita.
+SUMBER: METAPhilosophia: “Pencerahan” dan bagian wahdatul wujud
+
+=== POLEMIK: pencipta ===
+AKTIF: tidak
+KATEGORI: Ketuhanan & Logika
+JUDUL: “Kalau Semua Ada yang Menciptakan, Siapa yang Menciptakan Tuhan?”
+KATA: siapa yang menciptakan tuhan, tuhan diciptakan, rantai sebab, sebab pertama, kausalitas, tak terhingga, tidak berawal, sebab mutlak, tuhan punya pencipta, regresi tak terhingga
+DEK: Pertanyaan pamungkas yang dipakai untuk menjatuhkan keyakinan, dijawab dengan hitungan sederhana.
+POLEMIK: Jika semua harus punya pencipta, maka Tuhan pun punya pencipta, dan pencipta itu punya pencipta lagi, tanpa ujung. Sekilas terdengar telak, dan banyak orang berhenti di situ.
+JERNIH:
+- Sesuatu tidak bisa melampaui dirinya sendiri tanpa tambahan dari luar. Segelas teh tidak jadi segalon, satu ton beras tidak jadi sepuluh ton, sepuluh bola di satu ruangan tidak jadi lebih dari sepuluh, tanpa tambahan dari luar.
+- Sekarang bayangkan rantai sebab yang tak terbatas. Bila totalnya tetap, berarti totalnya terbatas. Bila totalnya terus bertambah, ia bertambah oleh dirinya sendiri, dan itu sama saja dengan terbatas.
+- Jadi rantai penciptaan tidak bisa mundur tanpa henti. Ia berhenti di satu titik: Penyebab yang tidak berawal. Pertanyaan “siapa yang menciptakan Tuhan” mensyaratkan Tuhan sebagai akibat, padahal yang sedang dibicarakan adalah titik berhentinya rantai itu sendiri.
+- Al-Quran pun mengajukan pertanyaan balik yang sama dasarnya: apakah mereka tercipta tanpa sesuatu, ataukah mereka yang menciptakan diri mereka sendiri?
+PEGANGAN: Pertanyaan itu tidak melemahkan Tuhan. Ia justru menunjukkan bahwa rantai sebab harus berakhir pada Sebab Mutlak yang tidak berawal.
+SUMBER: METAPhilosophia: sesi dialog ateis dan teis; “Daur”
+
+=== POLEMIK: kosong ===
+AKTIF: ya
+KATEGORI: Sains & Iman
+JUDUL: “Alam dari Kekosongan Kuantum”: Apa yang Sebenarnya Dibicarakan?
+KATA: kekosongan kuantum, alam dari kekosongan, vakum, fluktuasi kuantum, ketiadaan, ada dari tiada, big bang, medan kuantum, fisika kuantum, alam semesta muncul sendiri, tuhan tidak diperlukan, kosong, hampa, nihil, penciptaan dari ketiadaan
+DEK: Kata “kosong” dipakai seolah sama dengan “tiada”. Di fisika, kosong ternyata ada isinya, dan yang dibicarakan hanyalah alam.
+POLEMIK: Argumen populer: alam semesta bisa muncul dari ketiadaan lewat fluktuasi kuantum, jadi doktrin penciptaan dianggap usang. Argumen ini sering dibawa ke media sosial dan membuat sebagian orang goyah.
+JERNIH:
+- Pertama, tetapkan dulu apa yang dibicarakan. Argumen itu berbicara tentang alam, yaitu ciptaan. Tuhan bukan bagian dari alam, jadi Tuhan tidak “berasal dari” kekosongan, medan, atau apa pun. Pembahasan fisika tidak menyentuh Tuhan sama sekali.
+- Periksa kata “kosong”. Kosong secara psikologis ada, kosong secara fisika ada, kosong sebagai tidak hadirnya sesuatu pun ada. Tidak ada satu pun konteks yang berarti ketiadaan mutlak.
+- Dalam fisika, vakum adalah medan kuantum pada keadaan energi terendah. Ia tetap ada, punya fluktuasi, dan darinya sesuatu bisa muncul. Berarti ia ketiadaan relatif yang tidak bisa kita persepsi, bukan tiada mutlak.
+- Konversi massa-energi (E=mc²) menunjukkan materi berubah bentuk, bukan lenyap menjadi tiada. Jadi “alam dari kekosongan” sebenarnya “satu keadaan alam berubah menjadi keadaan alam yang lain”.
+- Dari arah mana pun dibantah, hasilnya sama: yang dijelaskan sains adalah perubahan di dalam alam. Ia tidak membuktikan tiada mutlak menghasilkan sesuatu, dan tidak mengatakan apa pun tentang Tuhan.
+PEGANGAN: Sains menjelaskan bagaimana sesuatu berubah bentuk di dalam alam. Kekosongan kuantum adalah bagian dari ciptaan, bukan asal-usul Tuhan.
+SUMBER: Addendum: “Kosong Itu Ada”
+
+=== POLEMIK: kejahatan ===
+AKTIF: ya
+KATEGORI: Keadilan Tuhan
+JUDUL: Tuhan Membiarkan Kejahatan dan Penderitaan: Apakah Tuhan Tidak Adil?
+KATA: problem of evil, masalah kejahatan, kejahatan, penderitaan, musibah, bencana, tuhan membiarkan kejahatan, tuhan tidak adil, tuhan maha adil, teodisi, kenapa ada penderitaan, anak menderita, perang, bencana alam, ketidakadilan
+DEK: Penderitaan adalah alasan paling manusiawi mengapa iman goyah. Jawabannya dimulai dari cara menilai.
+POLEMIK: Ada kejahatan yang dibiarkan, ketidakadilan yang berlangsung, hidup yang jauh dari sempurna. Dari situ orang menyimpulkan Tuhan buruk, tidak adil, atau tidak sempurna.
+JERNIH:
+- Penilaian baik dan buruk selalu lewat perbandingan. Saya buruk dibanding teman saya, teman saya baik dibanding orang lain. Tanpa pembanding, tidak ada ukuran buruk.
+- Al-Quran mengajarkan nalar ini: seandainya di langit dan bumi ada tuhan-tuhan selain Allah, keduanya telah binasa (Al-Anbiya 21:22). Jika hanya ada satu Tuhan tanpa sekutu, dengan Tuhan mana Dia hendak dibandingkan?
+- Karena itu Allah tidak diukur dengan “baik atau buruk” manusia. Allah Maha Benar. Adil, karena semua terjadi sesuai prioritas dan yang terbaik hanya datang dari-Nya. Sempurna, karena kuasa-Nya tidak terhalangi.
+- “Relatif” bukan berarti benar atau salah, melainkan beragam, dinamis, banyak peluang, banyak pilihan, dan banyak keringanan. Benar-salah ada pada keputusan manusia sebagai subjek, bukan pada keragaman realita.
+PEGANGAN: Penderitaan adalah nyata bagi manusia dan layak disikapi dengan empati. Tetapi menyimpulkan Tuhan buruk berarti memakai ukuran antarmanusia untuk Zat yang tidak punya pembanding.
+SUMBER: METAPhilosophia: “Karena Kejahatan Dibiarkan Terjadi Oleh-Nya Maka Tuhan Jahat?”
+
+=== POLEMIK: kabah ===
+AKTIF: ya
+KATEGORI: Ibadah
+JUDUL: Umat Islam Menyembah Ka’bah? Tuduhan yang Dijawab Pemindahan Kiblat
+KATA: kabah, ka'bah, menyembah kabah, menyembah batu, kiblat, pemindahan kiblat, berhala, sesembahan, thawaf, hajar aswad, penyembah batu, masjidil haram, musyrik, patung
+DEK: Semua salat menghadap satu bangunan, dikira itu sesembahannya.
+POLEMIK: Ke mana pun umat Islam beribadah, arahnya ke Ka’bah. Maka pengkritik menyimpulkan Ka’bah adalah “tuhan” umat Islam. Orang yang baru belajar bisa terguncang oleh tuduhan seringkas ini.
+JERNIH:
+- Pertanyaannya dibalik: kalau Ka’bah bukan yang disembah, apa bedanya dengan Allah sebagai sesembahan? Jawabannya ada pada peristiwa pemindahan kiblat dari Baitul Maqdis ke Masjidil Haram.
+- Al-Baqarah 2:142 menegaskan timur dan barat adalah milik Allah. Yang berpindah adalah lokasi, dan lokasi itu ciptaan milik Allah, bukan Allah itu sendiri. Kalau kiblat adalah Tuhan, tentu Tuhan tidak bisa “dipindah”.
+- Al-Baqarah 2:144 menyebut Nabi diarahkan ke Masjidil Haram sesuai arah yang beliau harapkan. Jadi Ka’bah adalah titik petunjuk arah salat, bukan tujuan sembah.
+- Saat berzikir, arah kesadaran tidak selalu ke kiblat. Setelah memungkinkan untuk salat, tubuh menghadap Ka’bah sedangkan kesadaran menuju Allah. Itulah dua posisi yang berbeda.
+PEGANGAN: Kiblat adalah arah kebersamaan dalam beribadah, sedangkan yang disembah tetap Allah. Fakta bahwa kiblat bisa dipindah adalah bukti bahwa ia bukan sesembahan.
+SUMBER: METAPhilosophia: “Ka’bah Bukan Sesembahan”
+
+=== POLEMIK: nasikh ===
+AKTIF: ya
+KATEGORI: Al-Quran
+JUDUL: Ayat Al-Quran “Diganti”? Memahami Nasikh Mansukh Tanpa Menuduh Al-Quran Kontradiktif
+KATA: nasikh mansukh, ayat diganti, ayat dihapus, ayat dibatalkan, pembatalan ayat, al quran berubah, al quran kontradiksi, karangan muhammad, aturan berganti, perubahan hukum, hukum bertahap, khamar bertahap, penyisipan ayat, kemurnian al quran, tuduhan penyisipan, intervensi allah
+DEK: Kalau ada ayat yang dibatalkan, benarkah Al-Quran konsisten?
+POLEMIK: Orang mendengar bahwa sebagian ayat dibatalkan oleh ayat lain. Pengkritik bertanya: kalau Tuhan Maha Tahu, mengapa perlu merevisi firman-Nya? Sebagian orang beriman pun jadi bingung.
+JERNIH:
+- Menurut METAFilsafat, secara mendasar tidak ada ayat yang kontradiksi dan tidak ada yang dibatalkan oleh ayat lain. Tidak ada ayat yang batil, semuanya tetap berlaku dan terpakai (Fussilat 41:42).
+- Perubahan aturan yang tampak, misalnya dari boleh lalu dilarang, bukan bukti pembatalan. Itu pengajaran bertahap. Contohnya minuman memabukkan, yang dijelaskan dengan hitungan untung-rugi lebih dulu (Al-Baqarah 2:219) sebelum dilarang tegas.
+- Ayat yang menjelaskan tahap awal tetap berlaku untuk pola serupa yang perlu didekati pelan-pelan. Jadi bukan dihapus, melainkan dipakai sesuai konteksnya.
+- Kalaupun ada aturan yang tergantikan, itu terjadi sebelum Al-Quran dibukukan. Tidak ada ayat yang seharusnya ada lalu terlewat, dan bahkan bila ada dilema memilih ayat, di situ ada penjagaan Allah.
+PEGANGAN: Perbedaan hierarki dan tahapan tidak sama dengan kontradiksi. Cara membacanya yang perlu dijernihkan, bukan isinya yang goyah. Soal rincian hukum tetap dirujuk ke ulama.
+SUMBER: METAPhilosophia: “Nasikh Mansukh”
+
+=== POLEMIK: reinkarnasi ===
+AKTIF: ya
+KATEGORI: Keyakinan & Kesadaran
+JUDUL: Reinkarnasi: Banyak yang Mengaku Ingat Kehidupan Lalu, Apakah Itu Bukti?
+KATA: reinkarnasi, lahir kembali, hidup kembali, karma, samsara, hipnosis regresi, regresi, kehidupan masa lalu, ingatan masa lalu, ingat kehidupan lalu, roh, jiwa, bawah sadar, dikembalikan ke dunia, tanasukh
+DEK: Kesaksian dan hipnosis regresi sering dipakai untuk menyatakan manusia lahir kembali.
+POLEMIK: Ada orang yang merasa mengenal tempat yang belum pernah didatangi, ada yang di bawah hipnosis berbicara sebagai sosok lain, dan ada ayat tentang hidup dan mati berulang. Dari sini disimpulkan bahwa manusia terlahir kembali dan seharusnya Islam pun menerimanya.
+JERNIH:
+- Pengalamannya tidak ditolak. METAFilsafat menerima bahwa fenomena itu terjadi, lalu bertanya apa penjelasannya.
+- Kehidupan seseorang meninggalkan cetakan yang sangat rinci di bawah sadar. Bila diputar ulang, cetakan itu tampak seolah hidup dan berkesadaran, padahal sekadar peragaan ulang. Dalam hipnosis regresi, bawah sadar menampilkan profil yang ada, dan profil itu terasa seperti pribadi lain.
+- Jadi fenomenanya nyata, tetapi tidak harus berarti orang yang sama hidup lagi. Penjelasan ini juga berlaku pada mimpi bertemu yang telah wafat, atau perasaan mirip seseorang yang telah tiada.
+- Soal ayat, lihat inti reinkarnasi: hidup kembali untuk menyempurnakan kualitas hidup. Al-Mu’minun 23:99-100 justru menyebut permintaan untuk dikembalikan agar berbuat baik ditolak. Al-Baqarah 2:28 menyebut hidup-mati berulang, tetapi tidak menyebut tujuan memperbaiki diri.
+- Ayat tentang dikembalikan kepada usia yang tua (An-Nahl 16:70) konteksnya orang yang masih hidup menjadi pikun, bukan lahir kembali sebagai bayi.
+- Penjelasan ini dibatasi pada konteks Al-Quran. Pemeluk keyakinan lain boleh berpendapat berbeda, dan tidak ada paksaan.
+PEGANGAN: Pengalaman ingat kehidupan lalu dapat dijelaskan tanpa menyimpulkan kelahiran kembali. Dalam konteks Al-Quran, kesempatan kembali ke dunia untuk memperbaiki diri tidak ada.
+SUMBER: METAPhilosophia: “Reinkarnasi” dan “Ini penting, agar kita tidak memahami ayat di luar konteks”
+
+=== POLEMIK: haji ===
+AKTIF: ya
+KATEGORI: Ibadah
+JUDUL: Naik Haji Cuma Menguntungkan Arab? Kuota, Biaya, dan Devisa
+KATA: haji, naik haji, umrah, kuota haji, devisa, biaya haji, uang haji, arab saudi, makkah, mekah, menguntungkan arab, untung arab, rukun islam, kalau mampu, ekonomi haji, bisnis haji, haji cuma ritual
+DEK: Keberatan yang terdengar masuk akal: uang jamaah mengalir ke satu negeri.
+POLEMIK: Tuduhannya: haji hanya menguntungkan pihak di Makkah lewat devisa, biaya yang besar, dan kuota, sehingga ibadah dianggap alat ekonomi. Ada juga yang bertanya kenapa rukun Islam dibatasi “bagi yang mampu” dan diberi kuota.
+JERNIH:
+- Terima bantahannya, lalu ikuti sampai ujung. Memang ada manfaat ekonomi bagi tempat tujuan. Pertanyaannya, apakah manfaat itu tujuan ibadahnya atau akibat dari lokasinya?
+- Lokasinya jauh, jadi perlu biaya. Itu akibat letak tempat, bukan tujuan ibadah. Orang yang tinggal dekat Makkah pun tetap perlu dana, hanya lebih sedikit.
+- Syarat “kalau mampu” tidak membagi rukun menjadi untuk golongan tertentu. Rukunnya tetap universal. Syarat itu tanda realistis, seperti sedekah yang juga sesuai kemampuan.
+- Kuota ada karena tempatnya terbatas. Tanpa pembatasan, tidak ada tempat yang cukup untuk semua orang pada waktu yang sama.
+- Haji juga tidak bisa diganti sekadar “hadirkan hatimu saja”. Ritual fisik diperlukan karena kita masih hidup di wilayah fisik, dan batin dibenahi bersama ritualnya, bukan dipisahkan.
+PEGANGAN: Biaya, kuota, dan syarat mampu adalah akibat wajar dari jarak dan tempat yang terbatas. Lakukan sesuai kemampuan, lalu sempurnakan bertahap.
+SUMBER: METAPhilosophia: pembahasan tentang haji, “kalau mampu”, dan kuota
+
+=== POLEMIK: kekerasan ===
+AKTIF: ya
+KATEGORI: Hukum & Kekerasan
+JUDUL: Islam Dituduh Menghalalkan Pembunuhan: Bukankah Ada Perang dan Kemuliaan Mati Syahid?
+KATA: islam agama kekerasan, kekerasan, membunuh, pembunuhan, bunuh, jihad, perang, teroris, terorisme, radikal, bom bunuh diri, mati syahid, syahid, syuhada, dibunuh, melampaui batas, islam menghalalkan pembunuhan, membunuh orang kafir
+DEK: Tuduhan bahwa Islam agama kekerasan dijernihkan lewat batas membunuh dan perbedaan antara dianjurkan dibunuh dengan terbunuh.
+POLEMIK: Tuduhannya: Islam membolehkan bahkan memuliakan pembunuhan. Ada ayat tentang perang, ada kemuliaan mati syahid, sehingga dianggap mendorong orang mencari kematian dengan membunuh atau dibunuh.
+JERNIH:
+- Terima bantahannya: memang ada ayat tentang perang dan ada derajat syahid. Lalu ikuti konsekuensinya, yaitu aturan apa yang mengikat semuanya.
+- Membunuh sendiri dilarang keras. Membunuh seseorang tanpa alasan yang benar disamakan dengan membunuh seluruh manusia (Al-Ma'idah 5:32). Yang melanggarnya masuk kategori zalim.
+- Bahkan ketika membunuh dibolehkan karena alasan yang benar, tidak boleh melampaui batas (Al-Isra' 17:33). Maka tidak ada konsep Islam yang mengizinkan pembunuhan sadis, pembunuhan tanpa alasan, atau pembunuhan sebagai ritual.
+- Kisah pengorbanan Nabi Ibrahim ditutup dengan diselamatkannya sang putra. Pelajarannya: kekejian membunuh anak sendiri tidak dibenarkan, bahkan dengan alasan yang tampak mulia demi Allah.
+- Bedakan menganjurkan membunuh dengan keadaan terbunuh. Anjuran membunuh dilarang keras karena sikap membunuh bisa salah. Syahid adalah keadaan pasif yang menimpa orang yang membela kebenaran, bukan target yang dicari. Pembunuh para nabi justru dikecam keras (Ali 'Imran 3:21).
+- Kematian terbaik pun tidak harus lewat dibunuh. Yang dipuji adalah akhir yang baik dalam memperjuangkan nilai ketuhanan, bukan mencari-cari terbunuh.
+- Dari arah mana pun dibantah, hasilnya sama: tidak ada izin membunuh tanpa alasan yang benar, tidak boleh melampaui batas, dan terbunuh bukan sesuatu yang dianjurkan untuk dicari.
+PEGANGAN: Tuduhan kekerasan menabrak aturan Islam sendiri: membunuh dilarang keras, kalaupun dibolehkan ada batasnya, dan syahid bukan anjuran untuk mencari kematian.
+SUMBER: Addendum: “Islam Mengatur tentang Pembunuhan”; “Kematian Melalui Dibunuh Bukan Anjuran, Tetapi Kalau Terjadi dalam Perjuangan Ketuhanan, Itulah Syahid”
+
+=== POLEMIK: terpecah ===
+AKTIF: ya
+KATEGORI: Umat & Sejarah
+JUDUL: “Islam Terpecah Belah, Jadi Mana yang Benar?”: Menjawab Tuduhan Perpecahan
+KATA: islam terpecah belah, perpecahan, terpecah belah, golongan, mazhab, sekte, aliran, firqah, musyrik, ar rum 32, khilafiyah, perbedaan, islam banyak golongan, umat islam bertengkar, perpecahan umat
+DEK: Banyaknya golongan dipakai untuk menuduh Islam tidak satu. Pertanyaan balik: siapa yang memecah belah?
+POLEMIK: Tuduhannya: Islam seharusnya satu, tetapi terbagi menjadi banyak golongan yang masing-masing merasa benar. Penuduh membawa Ar-Rum 31-32 tentang orang yang memecah agamanya menjadi golongan-golongan, lalu menyimpulkan umat Islam termasuk yang musyrik.
+JERNIH:
+- Terima keberatannya: golongan memang ada. Lalu bedakan beda dengan pecah. Beda berarti tidak sama, tetapi tidak harus berpecah. Islam tetap satu karena semua golongan memakai Al-Quran yang sama, dan agama lain pun punya perbedaan di dalamnya.
+- Minta tuduhan bisa ditunjuk: siapa pihak yang memecah belah, dan siapa yang musyrik di kalangan Islam? Tuduhan yang tidak bisa menunjuk siapa pun hanya menduga-duga (Al-Baqarah 2:78), sehingga tidak bisa diuji.
+- Penyebab yang dibawa penuduh sendiri adalah perilaku manusia: ikut kebanyakan orang (Al-An'am 6:116), meneruskan tradisi nenek moyang tanpa dasar (Al-Baqarah 2:170), dan banyak mengambil rujukan di luar Al-Quran. Semuanya perilaku umat, bukan isi ajaran.
+- Ketidakpatuhan sebagian umat bukan tanda ketidaksempurnaan Islam. Itu terjadi di agama mana pun. Ar-Rum 31-32 menggambarkan kondisi manusia, dan kesimpulannya diserahkan kepada nalar pembaca.
+- Menggeneralisasi ke masa depan pun tidak valid: ajaran yang benihnya kuat dan Al-Quran yang terpelihara tidak menjadi lemah hanya karena sebagian pengikutnya lemah.
+- Dari arah mana pun dibantah, kritiknya berhenti di perilaku umat. Ia tidak sampai ke ajaran, sehingga tidak berhasil membantah hal yang prinsip.
+PEGANGAN: Yang diuji oleh perpecahan adalah kepatuhan umat, bukan kesempurnaan ajaran. Beda tidak sama dengan pecah.
+SUMBER: METAPhilosophia: “Islam Tak Terpecah Belah”; “Menarik diskusi ini tentang tuduhan Islam terpecah belah”
+
+=== POLEMIK: kontradiksi ===
+AKTIF: ya
+KATEGORI: Memahami Al-Quran
+JUDUL: “Allah Belum Mengetahui?”: Dugaan Kontradiksi dalam Al-Quran dan Beda Konteks
+KATA: dugaan kontradiksi, ayat bertentangan, al quran bertentangan, allah belum mengetahui, allah tidak tahu, at taubah 9:16, salah terjemah, terjemahan, beda konteks, kesalahan al quran, pengetahuan allah, ayat saling bantah, kitab salah, inkonsisten
+DEK: Satu kalimat dalam terjemahan terbaca seolah pengetahuan Allah terbatas. Dibaca utuh, maknanya berbeda.
+POLEMIK: Penanya membawa Al-Quran Surah At-Taubah 9:16 yang diterjemahkan “padahal Allah belum mengetahui orang-orang yang berjihad di antara kamu”. Kesannya Allah belum tahu, sehingga dianggap bertentangan dengan ayat-ayat lain tentang Allah Maha Mengetahui.
+JERNIH:
+- Terima keberatannya: kalimat itu, bila dipotong, memang terdengar seperti pengetahuan yang terbatas. Lalu baca ayatnya utuh, jangan satu potongan.
+- Ayat itu terdiri dari tiga bagian yang saling melengkapi. Pertama, Allah “belum mengetahui” dalam arti belum menyaksikan bukti dari orang-orang yang berjihad. Kedua, kamu diminta membuktikan bahwa kamu tidak mengambil teman setia selain Allah, Rasul-Nya, dan orang beriman. Ketiga, Allah Maha Mengetahui apa yang kamu kerjakan, jadi tidak bisa ditipu.
+- Benang merahnya: ayat ini mengingatkan sedang berurusan dengan siapa, sehingga jangan menipu orang beriman, karena ada Allah yang tidak bisa ditipu sebagai saksi.
+- Prinsipnya, Al-Quran menegaskan tidak ada pertentangan di dalamnya. Maka menjelaskan satu ayat dengan ayat lain bukan keluar konteks, melainkan menautkan konteks yang sama atau yang berbeda di bawah konteks induknya.
+- Dari arah mana pun dibaca, “belum mengetahui” tidak bisa dimaknai pengetahuan Allah terbatas, karena ayat yang sama menutup dengan Maha Mengetahui.
+PEGANGAN: Dugaan kontradiksi biasanya berasal dari potongan kalimat atau terjemahan yang dilepas dari konteks. Baca ayat utuh dan tautkan dengan ayat lain.
+SUMBER: METAPhilosophia: “Dugaan Kontradiksi dan Beda Konteks”; “Relevansi (Makshum) Artikel”
+
+=== POLEMIK: ragu ===
+AKTIF: ya
+KATEGORI: Kisah Nabi
+JUDUL: Apakah Nabi Muhammad Pernah Ragu terhadap Wahyu?
+KATA: nabi muhammad ragu, keraguan nabi, ragu terhadap wahyu, yunus 10:94, jika engkau ragu, nabi tidak yakin, nabi tak pernah ragu, ragu dan tidak tahu, wahyu muhammad, muhammad ragu
+DEK: Ayat yang berbunyi “jika engkau ragu” dipakai untuk menuduh nabi tidak yakin pada wahyunya.
+POLEMIK: Ada ayat yang memerintahkan, kalau sampai timbul keraguan, bertanyalah kepada orang yang membaca kitab sebelum engkau (Yunus 10:94). Pengkritik menyimpulkan bahwa Nabi Muhammad pernah ragu terhadap apa yang diwahyukan kepadanya.
+JERNIH:
+- Terima bacaan itu lalu perhatikan kata “jika”. Allah menegaskan keraguan sebagai hal yang belum terjadi, yaitu peringatan, bukan laporan bahwa keraguan itu ada.
+- Perintahnya pun jelas: bila sampai ada keraguan, cari tahu bahwa sebagian kitab terdahulu membenarkan apa yang diturunkan di Al-Quran. Yang dikatakan hanya sebagian dari kitab terdahulu, bukan seluruhnya.
+- Bedakan ragu dari tidak tahu. Yang ragu berakhir dengan membantah. Yang tidak tahu berakhir dengan mencari tahu. Nabi tidak membantah wahyu, beliau tidak tahu lalu Allah mengajarinya, dan keadaan akhirnya adalah keyakinan.
+- Keyakinan itu terlihat dari apa yang beliau disuruh nyatakan: beliau hanya manusia seperti kamu yang menerima wahyu bahwa Tuhan kamu Tuhan Yang Maha Esa (Al-Kahf 18:110).
+- Dari arah mana pun dibaca, hasilnya sama: tidak ada ayat yang menyatakan Nabi membantah atau menolak wahyu. Menafsirkan “jika” sebagai “sudah” justru meremehkan ketelitian Al-Quran.
+PEGANGAN: Kata “jika” menandakan sesuatu yang belum terjadi. Tidak tahu lalu diajari tidak sama dengan ragu lalu membantah.
+SUMBER: METAPhilosophia: “Nabi Muhammad Saw Tak Pernah Ragu”
+
+=== POLEMIK: kafir ===
+AKTIF: ya
+KATEGORI: Agama & Toleransi
+JUDUL: Istilah “Kafir” Dianggap Menghina Agama Lain: Siapa yang Sebenarnya Menjadi Korban?
+KATA: kafir, mengkafirkan, istilah kafir, intoleran, intoleransi, toleransi, agama lain, domba tersesat, playing victim, korban, nasrani, kristen, menghina agama lain, perusuh, al maidah 82, menjelekkan agama lain
+DEK: Islam dituduh merendahkan agama lain lewat kata kafir, padahal tiap komunitas punya istilahnya sendiri.
+POLEMIK: Tuduhannya: Islam mencap orang yang tidak seiman sebagai kafir, sehingga dianggap intoleran dan menghina agama lain. Sebagian orang lalu bersikap sebagai korban ketika istilah serupa dipakai agama lain terhadap umat Islam.
+JERNIH:
+- Terima bahwa istilah itu ada, lalu ikuti ke mana arah bantahan ini. Islam memakai kata kafir untuk yang bukan Islam, dan Kristen memakai istilah domba tersesat untuk yang bukan Kristen. Masing-masing komunitas punya standar keimanan sendiri.
+- Jadi tidak perlu bersikap seperti korban ketika agama lain memakai istilahnya sendiri, karena agama sendiri pun punya istilah serupa untuk yang lain.
+- Al-Quran juga mengajarkan bersikap sesuai konteks. Orang-orang yang menyebut diri Nasrani, karena di antara mereka ada pendeta dan rahib yang tidak menyombongkan diri, disebut paling dekat persahabatannya dengan orang beriman (Al-Ma'idah 5:82). Menghargai karakter baik seseorang tidak berarti menyetujui keyakinannya.
+- Pertanyaan yang sensitif tidak bermasalah selama disampaikan dengan sopan. Kalau jawabannya belum memuaskan, teruskan bertanya dengan baik, bukan dengan mencaci. Kalau tidak setuju, pilihan terbaik adalah diam atau keluar dari diskusi.
+- Dari arah mana pun dibantah, hasilnya sama: setiap keyakinan punya batas dan istilahnya sendiri, dan yang diuji adalah adab menyampaikannya, bukan hak memiliki istilah itu.
+PEGANGAN: Istilah keimanan dimiliki setiap komunitas. Yang membedakan adalah adab dalam bertanya dan menyikapi, bukan siapa yang paling pantas merasa terhina.
+SUMBER: METAPhilosophia: “PLAYING VICTIM — Mengkafirkan Agama Lain”
+
+=== POLEMIK: hinaan ===
+AKTIF: ya
+KATEGORI: Adab & Penghinaan
+JUDUL: Agama dan Nabi Dihina: Mengapa Nabi Sabar, dan Apa yang Harus Kita Lakukan?
+KATA: penghinaan agama, hinaan, menghina islam, menghina nabi, penistaan agama, ejekan, olok-olok, ledekan, cacian, nabi dihina, nabi sabar, kenapa nabi tidak marah, adab berdebat, lapor admin, cemoohan, melecehkan, pelecehan, meledek islam
+DEK: Rasa marah saat agama dihina dijernihkan lewat tiga alasan menghentikan penghinaan.
+POLEMIK: Pertanyaan yang sering muncul: para nabi sabar meski dihina, diinjak, dan dimusuhi, tetapi umatnya merasa marah saat agama dan nabinya dihina. Apakah marah itu keliru, dan bagaimana menyikapi penghinaan terhadap agama atau kepercayaan tertentu?
+JERNIH:
+- Terima rasa kesal itu sebagai hal manusiawi, lalu tanyakan untuk apa penghinaan perlu dihentikan.
+- Alasan pertama: hinaan dapat meruntuhkan fondasi keimanan orang yang pengetahuannya belum cukup. Tugas kita mencegahnya agar fondasi mereka tetap terjaga.
+- Alasan kedua: bila keimanan suatu komunitas memang teruji kokoh, penghinaan tetap perlu dihentikan atas dasar tuduhan kebohongan.
+- Alasan ketiga: bila tuduhan kebohongan tidak bisa dihentikan, penghinaan harus dihentikan atas dasar kemanusiaan yang beradab. Ungkapan kasar menyentuh ego yang sangat sensitif, membuat orang kehilangan pertimbangan, memutus silaturahmi, dan berakhir pada pertikaian.
+- Di ruang diskusi, bertanya hal sensitif boleh asal sopan. Kalau tidak setuju, diam dan keluar lebih baik daripada meledak dengan kata tidak pantas. Pesan yang menghina nabi atau agama sebaiknya segera dilaporkan ke admin, karena membiarkannya juga tanggung jawab.
+- Dari arah mana pun dilihat, kesimpulannya sama: kesabaran bukan berarti membiarkan, dan penegakan adab dilakukan dengan cara yang tidak menambah pertikaian.
+PEGANGAN: Hentikan penghinaan karena melindungi iman yang rapuh, menolak kebohongan, dan menjaga adab kemanusiaan, bukan karena emosi.
+SUMBER: METAPhilosophia: “Penghinaan Terhadap Agama Atau Kepercayaan Tertentu”; “PLAYING VICTIM — Mengkafirkan Agama Lain”
+
+=== POLEMIK: sesat ===
+AKTIF: ya
+KATEGORI: Ketuhanan
+JUDUL: “Allah Menyesatkan Manusia?”: Menjawab Tuduhan dan Menjelekkan Islam dengan Ayat Agama Lain
+KATA: allah menyesatkan, disesatkan allah, tersesat, kesesatan, petunjuk, hidayah, al a'raf 186, fasik, ateis tidak diberi petunjuk, membiarkan sesat, mazmur, kitab agama lain, menjelekkan islam dengan agama lain
+DEK: Ayat yang berbunyi Allah membiarkan seseorang sesat dibaca sepotong, lalu dipakai menjelekkan Islam.
+POLEMIK: Ada yang membawa ayat Al-A'raf 7:186 (barang siapa dibiarkan sesat oleh Allah, tak ada yang memberinya petunjuk) dan menyandingkannya dengan ayat kitab agama lain yang berbunyi Tuhan menunjukkan jalan kepada orang yang sesat. Kesimpulannya: Tuhan Islam menyesatkan, sedangkan Tuhan agama lain menuntun.
+JERNIH:
+- Terima perbandingannya lalu baca ayat Al-Quran dalam konteks yang lebih luas, bukan sepotong-sepotong.
+- Allah membiarkan sesat orang yang keadaannya sudah fasik, yaitu keterlaluan. Karena itu perlu dibuktikan bahwa sesungguhnya merekalah yang tersesat. Ada juga ayat yang menggambarkan bahwa mereka yang menolak justru menganggap orang beriman sesat (Al-Muthaffifin 83:32).
+- Allah memberi banyak tempat dan cara untuk memperoleh petunjuk, seperti yang dicontohkan Nabi Musa kepada kaumnya (Al-Baqarah 2:67). Peluang terbuka bagi yang sungguh-sungguh mencari kebenaran, kecuali yang menutup diri.
+- Pertanyaan balik: bila Tuhan versi penuduh lebih menghendaki petunjuk, mengapa banyak orang ateis tidak mendapat petunjuk? Jawabannya sama dengan di atas, mereka menutup diri.
+- Membawa agama lain untuk menjelekkan Islam tidak membantu menghadapi pihak ateis, karena sesama umat beragama justru bertengkar. Cara yang lebih bermanfaat adalah saling memahami titik temu keimanan.
+- Dari arah mana pun dibaca, hasilnya sama: dibiarkan sesat adalah akibat menutup diri dari petunjuk yang sebenarnya tersedia, bukan Tuhan yang sengaja menyesatkan.
+PEGANGAN: Dibiarkan sesat adalah akibat menutup diri, bukan kehendak menyesatkan. Baca ayatnya utuh dan jangan mengadu agama di hadapan ateis.
+SUMBER: METAPhilosophia: “Jika anda membawa-bawa agama lain untuk menjelekkan agama Islam, sikap itu justru keliru...”
+
+=== SINONIM ===
+# Satu baris = satu kelompok kata yang dianggap sama. Kata yang diketik pengunjung otomatis dicari bersama semua kata sekelompoknya.
+tuhan, allah, rabb, ilahi, khalik, pencipta, sang pencipta
+energi, tenaga, daya, kekuatan
+cahaya, nur, sinar
+nabi, rasul, utusan, muhammad, rasulullah
+quran, alquran, al-quran, al quran, kitab suci, wahyu
+ayat, firman, surat, surah
+hina, menghina, hinaan, penghinaan, dihina, ejek, mengejek, ejekan, olok, olok-olok, mengolok-olok, ledek, meledek, ledekan, cemooh, mencemooh, cemoohan, nista, menista, menistakan, penistaan, lecehkan, melecehkan, pelecehan, caci, mencaci, cacian, hujat, menghujat, mencela, celaan
+tuduh, menuduh, tuduhan, dituduh, fitnah, memfitnah, dakwaan, dugaan
+bunuh, membunuh, pembunuhan, terbunuh, dibunuh, menghabisi nyawa
+kekerasan, teror, teroris, terorisme, radikal, radikalisme, brutal, sadis, bom
+perang, jihad, peperangan, berperang
+syahid, syuhada, martir, mati syahid
+kafir, kufur, mengkafirkan, orang kafir, non muslim, bukan islam
+musyrik, syirik, menyekutukan, persekutuan
+sesat, kesesatan, menyesatkan, tersesat, disesatkan, menyimpang
+petunjuk, hidayah, bimbingan
+ateis, atheis, ateisme, atheisme, tidak bertuhan, tak bertuhan, anti tuhan
+agnostik, agnostisisme, tidak tahu
+kontradiksi, bertentangan, pertentangan, kontradiktif, saling bertentangan, tidak konsisten, inkonsisten, tak konsisten, saling bantah
+salah, kesalahan, keliru, kekeliruan
+perpecahan, pecah, terpecah, terpecah belah, memecah belah, golongan, mazhab, madzhab, aliran, sekte, firqah
+reinkarnasi, titisan, lahir kembali, tanasukh, samsara, karma, hidup kembali, kelahiran kembali
+roh, ruh, jiwa, arwah, nyawa
+haji, umrah, naik haji, ibadah haji
+makkah, mekah, mekkah, tanah suci, tanah haram
+devisa, uang, biaya, ongkos, ekonomi, bisnis, komersial, untung, keuntungan, menguntungkan, laba
+kuota, jatah, antrean, antrian
+kabah, kakbah, ka'bah, baitullah, kiblat, qiblat
+berhala, patung, sesembahan, penyembahan, menyembah batu, pemujaan
+kosong, kekosongan, vakum, hampa, ketiadaan, nihil, tiada
+kuantum, quantum, fisika kuantum
+alam, semesta, kosmos, universe, jagat raya
+sains, ilmu pengetahuan, ilmiah, ilmu
+jahat, kejahatan, evil, keburukan, kebusukan
+derita, penderitaan, musibah, bencana, malapetaka, kesengsaraan
+adil, keadilan, zalim, kezaliman, ketidakadilan
+nasikh, mansukh, naskh, diganti, dihapus, dibatalkan, pembatalan, penggantian
+ragu, keraguan, bimbang, syak, tidak yakin
+intoleran, intoleransi, toleransi, menghargai agama lain
+islam, muslim, umat, agama islam, kaum muslimin
+sufi, tasawuf, mistik, mistikus, tarekat
+manusia, insan, orang
+takdir, qadar, nasib, ketentuan
+evolusi, darwin, seleksi alam
+pasrah, kepasrahan, tawakal
+sabar, kesabaran, tabah
+marah, emosi, murka, kesal
+dosa, maksiat, kesalahan moral
+surga, jannah, akhirat
+neraka, jahannam, azab, siksa
